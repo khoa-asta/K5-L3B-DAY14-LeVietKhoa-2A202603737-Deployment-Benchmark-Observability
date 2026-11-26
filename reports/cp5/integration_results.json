@@ -1,0 +1,95 @@
+{
+  "run_at_utc": "2026-11-26T09:13:03.812020+00:00",
+  "base_url": "http://127.0.0.1:39707",
+  "port": 39707,
+  "checks": [
+    {
+      "file": "compose_health.http",
+      "status": 200
+    },
+    {
+      "file": "compose_ready.http",
+      "status": 200
+    },
+    {
+      "file": "missing_key.http",
+      "status": 401
+    },
+    {
+      "file": "invalid_key.http",
+      "status": 401
+    },
+    {
+      "file": "empty_question.http",
+      "status": 422
+    },
+    {
+      "file": "blank_question.http",
+      "status": 422
+    },
+    {
+      "file": "long_question.http",
+      "status": 422
+    },
+    {
+      "file": "malformed_json.http",
+      "status": 422
+    },
+    {
+      "file": "concurrent_success.http",
+      "status": 200
+    },
+    {
+      "file": "concurrent_limited.http",
+      "status": 429
+    },
+    {
+      "file": "rate_limit_after_restart.http",
+      "status": 429
+    }
+  ],
+  "concurrency": {
+    "requests": 20,
+    "concurrency": 20,
+    "limit_per_minute": 10,
+    "workers": 2,
+    "statuses": [
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      429,
+      429,
+      429,
+      429,
+      429,
+      429,
+      429,
+      429,
+      429,
+      429
+    ],
+    "successful": 10,
+    "limited": 10
+  },
+  "redis_rate_window_count": 10,
+  "image": {
+    "id": "sha256:d915dea2e6fbce64d47614df28544ef8aedbf95784a6a9bfb882602fc8f7e293",
+    "content_size_bytes": 66559562,
+    "user": "appuser",
+    "disk_usage_bytes": 286274321
+  },
+  "rate_limit_preserved_after_container_restart": true,
+  "valid_json_log_count": 38,
+  "cleanup": {
+    "exit_code": 0,
+    "remaining_containers": [],
+    "remaining_volumes": []
+  }
+}

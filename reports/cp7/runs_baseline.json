@@ -1,0 +1,230 @@
+[
+  {
+    "name": "eval_v1",
+    "command": [
+      "/tmp/lab14-cp7-venv/bin/python",
+      "eval/run_eval.py",
+      "--url",
+      "http://localhost:8001",
+      "--min-accuracy",
+      ".85",
+      "--out",
+      "reports/eval_v1.json"
+    ],
+    "started_at": "2026-11-26T10:30:45.891750+00:00",
+    "finished_at": "2026-11-26T10:30:50.329993+00:00",
+    "wall_seconds": 4.438,
+    "exit_code": 1,
+    "config": {
+      "MOCK_SLOW_RATE": 0,
+      "MOCK_ERROR_RATE": 0
+    }
+  },
+  {
+    "name": "eval_v2",
+    "command": [
+      "/tmp/lab14-cp7-venv/bin/python",
+      "eval/run_eval.py",
+      "--url",
+      "http://localhost:8002",
+      "--min-accuracy",
+      ".85",
+      "--baseline",
+      "reports/eval_v1.json",
+      "--out",
+      "reports/eval_v2.json"
+    ],
+    "started_at": "2026-11-26T10:30:50.336015+00:00",
+    "finished_at": "2026-11-26T10:30:55.287364+00:00",
+    "wall_seconds": 4.951,
+    "exit_code": 0,
+    "config": {
+      "MOCK_SLOW_RATE": 0,
+      "MOCK_ERROR_RATE": 0
+    }
+  },
+  {
+    "name": "eval_regression_v1",
+    "command": [
+      "/tmp/lab14-cp7-venv/bin/python",
+      "eval/run_eval.py",
+      "--url",
+      "http://localhost:8001",
+      "--min-accuracy",
+      ".85",
+      "--baseline",
+      "reports/eval_v2.json",
+      "--out",
+      "/mnt/c/Khoa/VinUni/Lab14/K5-L3B-DAY14-LeVietKhoa-2A202603737-Deployment-Benchmark-Observability/reports/cp7/eval_regression_v1.json"
+    ],
+    "started_at": "2026-11-26T10:30:55.292372+00:00",
+    "finished_at": "2026-11-26T10:30:59.656496+00:00",
+    "wall_seconds": 4.364,
+    "exit_code": 1,
+    "config": {
+      "MOCK_SLOW_RATE": 0,
+      "MOCK_ERROR_RATE": 0
+    }
+  },
+  {
+    "name": "load_v2_c1",
+    "command": [
+      "/tmp/lab14-cp7-venv/bin/python",
+      "load_test.py",
+      "--url",
+      "http://localhost:8002",
+      "--requests",
+      "300",
+      "--concurrency",
+      "1",
+      "--out",
+      "reports/load_v2_c1.json"
+    ],
+    "started_at": "2026-11-26T10:31:00.934891+00:00",
+    "finished_at": "2026-11-26T10:32:10.964690+00:00",
+    "wall_seconds": 72.758,
+    "exit_code": 0,
+    "config": {
+      "MOCK_SLOW_RATE": 0.03,
+      "MOCK_ERROR_RATE": 0.01
+    }
+  },
+  {
+    "name": "load_v2_c10",
+    "command": [
+      "/tmp/lab14-cp7-venv/bin/python",
+      "load_test.py",
+      "--url",
+      "http://localhost:8002",
+      "--requests",
+      "300",
+      "--concurrency",
+      "10",
+      "--out",
+      "reports/load_v2_c10.json"
+    ],
+    "started_at": "2026-11-26T10:32:10.969075+00:00",
+    "finished_at": "2026-11-26T10:32:19.921228+00:00",
+    "wall_seconds": 8.952,
+    "exit_code": 0,
+    "config": {
+      "MOCK_SLOW_RATE": 0.03,
+      "MOCK_ERROR_RATE": 0.01
+    }
+  },
+  {
+    "name": "load_v2_c50",
+    "command": [
+      "/tmp/lab14-cp7-venv/bin/python",
+      "load_test.py",
+      "--url",
+      "http://localhost:8002",
+      "--requests",
+      "300",
+      "--concurrency",
+      "50",
+      "--out",
+      "reports/load_v2_c50.json"
+    ],
+    "started_at": "2026-11-26T10:32:19.926347+00:00",
+    "finished_at": "2026-11-26T10:32:23.739915+00:00",
+    "wall_seconds": 3.814,
+    "exit_code": 0,
+    "config": {
+      "MOCK_SLOW_RATE": 0.03,
+      "MOCK_ERROR_RATE": 0.01
+    }
+  },
+  {
+    "name": "load_v2_c100",
+    "command": [
+      "/tmp/lab14-cp7-venv/bin/python",
+      "load_test.py",
+      "--url",
+      "http://localhost:8002",
+      "--requests",
+      "300",
+      "--concurrency",
+      "100",
+      "--out",
+      "reports/load_v2_c100.json"
+    ],
+    "started_at": "2026-11-26T10:32:23.745300+00:00",
+    "finished_at": "2026-11-26T10:32:27.806647+00:00",
+    "wall_seconds": 4.061,
+    "exit_code": 1,
+    "config": {
+      "MOCK_SLOW_RATE": 0.03,
+      "MOCK_ERROR_RATE": 0.01
+    }
+  },
+  {
+    "name": "load_v2_slow_0",
+    "command": [
+      "/tmp/lab14-cp7-venv/bin/python",
+      "load_test.py",
+      "--url",
+      "http://localhost:8002",
+      "--requests",
+      "300",
+      "--concurrency",
+      "20",
+      "--out",
+      "reports/load_v2_slow_0.json"
+    ],
+    "started_at": "2026-11-26T10:32:28.977965+00:00",
+    "finished_at": "2026-11-26T10:32:32.754634+00:00",
+    "wall_seconds": 3.777,
+    "exit_code": 0,
+    "config": {
+      "MOCK_SLOW_RATE": 0.0,
+      "MOCK_ERROR_RATE": 0.01
+    }
+  },
+  {
+    "name": "load_v2_slow_0.03",
+    "command": [
+      "/tmp/lab14-cp7-venv/bin/python",
+      "load_test.py",
+      "--url",
+      "http://localhost:8002",
+      "--requests",
+      "300",
+      "--concurrency",
+      "20",
+      "--out",
+      "reports/load_v2_slow_0.03.json"
+    ],
+    "started_at": "2026-11-26T10:32:33.896395+00:00",
+    "finished_at": "2026-11-26T10:32:39.173997+00:00",
+    "wall_seconds": 5.278,
+    "exit_code": 0,
+    "config": {
+      "MOCK_SLOW_RATE": 0.03,
+      "MOCK_ERROR_RATE": 0.01
+    }
+  },
+  {
+    "name": "load_v2_slow_0.1",
+    "command": [
+      "/tmp/lab14-cp7-venv/bin/python",
+      "load_test.py",
+      "--url",
+      "http://localhost:8002",
+      "--requests",
+      "300",
+      "--concurrency",
+      "20",
+      "--out",
+      "reports/load_v2_slow_0.1.json"
+    ],
+    "started_at": "2026-11-26T10:32:39.357113+00:00",
+    "finished_at": "2026-11-26T10:32:47.154402+00:00",
+    "wall_seconds": 7.797,
+    "exit_code": 1,
+    "config": {
+      "MOCK_SLOW_RATE": 0.1,
+      "MOCK_ERROR_RATE": 0.01
+    }
+  }
+]

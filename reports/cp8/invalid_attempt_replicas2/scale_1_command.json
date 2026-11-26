@@ -1,0 +1,29 @@
+{
+  "args": [
+    "docker",
+    "compose",
+    "-p",
+    "k5-day14-observability",
+    "run",
+    "--rm",
+    "locust",
+    "-f",
+    "/mnt/locust/locustfile.py",
+    "--host",
+    "http://nginx",
+    "--headless",
+    "-u",
+    "100",
+    "-r",
+    "10",
+    "-t",
+    "2m",
+    "--csv",
+    "/mnt/results/scale_1"
+  ],
+  "started_at": "2026-11-26T10:35:58.388186+00:00",
+  "finished_at": "2026-11-26T10:36:38.362253+00:00",
+  "elapsed_s": 40.89,
+  "exit_code": 1,
+  "env": {}
+}

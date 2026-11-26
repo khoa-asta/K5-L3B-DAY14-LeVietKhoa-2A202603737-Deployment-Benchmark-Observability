@@ -1,0 +1,301 @@
+{
+  "captured_at": "2026-11-26T10:44:12.885879+00:00",
+  "queries": {
+    "rps": {
+      "promql": "sum(rate(http_requests_total{job=\"agent\",route=\"/ask\"}[1m]))",
+      "response": {
+        "status": "success",
+        "data": {
+          "resultType": "vector",
+          "result": [
+            {
+              "metric": {},
+              "value": [
+                1795689852.887,
+                "19.012101138176476"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "p95_seconds": {
+      "promql": "histogram_quantile(.95,sum by(le)(rate(http_request_duration_seconds_bucket{job=\"agent\",route=\"/ask\"}[1m])))",
+      "response": {
+        "status": "success",
+        "data": {
+          "resultType": "vector",
+          "result": [
+            {
+              "metric": {},
+              "value": [
+                1795689852.889,
+                "0.29328609351465107"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "avg_seconds": {
+      "promql": "sum(rate(http_request_duration_seconds_sum{job=\"agent\",route=\"/ask\"}[1m])) / sum(rate(http_request_duration_seconds_count{job=\"agent\",route=\"/ask\"}[1m]))",
+      "response": {
+        "status": "success",
+        "data": {
+          "resultType": "vector",
+          "result": [
+            {
+              "metric": {},
+              "value": [
+                1795689852.891,
+                "0.23167335622560764"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "error_rate": {
+      "promql": "sum(rate(http_requests_total{job=\"agent\",route=\"/ask\",status=~\"5..\"}[1m])) / sum(rate(http_requests_total{job=\"agent\",route=\"/ask\"}[1m]))",
+      "response": {
+        "status": "success",
+        "data": {
+          "resultType": "vector",
+          "result": [
+            {
+              "metric": {},
+              "value": [
+                1795689852.896,
+                "0.008530086688488715"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "per_instance_rps": {
+      "promql": "sum by(instance)(rate(http_requests_total{job=\"agent\",route=\"/ask\"}[1m]))",
+      "response": {
+        "status": "success",
+        "data": {
+          "resultType": "vector",
+          "result": [
+            {
+              "metric": {
+                "instance": "172.18.0.4:8000"
+              },
+              "value": [
+                1795689852.898,
+                "9.293961764149158"
+              ]
+            },
+            {
+              "metric": {
+                "instance": "172.18.0.8:8000"
+              },
+              "value": [
+                1795689852.898,
+                "9.718139374027318"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "llm_tokens_per_second": {
+      "promql": "sum by(type)(rate(llm_tokens_total{job=\"agent\"}[1m]))",
+      "response": {
+        "status": "success",
+        "data": {
+          "resultType": "vector",
+          "result": [
+            {
+              "metric": {
+                "type": "input"
+              },
+              "value": [
+                1795689852.9,
+                "1469.7832672467543"
+              ]
+            },
+            {
+              "metric": {
+                "type": "output"
+              },
+              "value": [
+                1795689852.9,
+                "770.0669677115648"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "instances_up": {
+      "promql": "sum(up{job=\"agent\"})",
+      "response": {
+        "status": "success",
+        "data": {
+          "resultType": "vector",
+          "result": [
+            {
+              "metric": {},
+              "value": [
+                1795689852.902,
+                "2"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "llm_p95_seconds": {
+      "promql": "histogram_quantile(.95,sum by(le)(rate(llm_request_duration_seconds_bucket{job=\"agent\"}[1m])))",
+      "response": {
+        "status": "success",
+        "data": {
+          "resultType": "vector",
+          "result": [
+            {
+              "metric": {},
+              "value": [
+                1795689852.903,
+                "0.19770968050156762"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "cost_usd_per_hour": {
+      "promql": "sum(rate(llm_cost_usd_total{job=\"agent\"}[5m]))*3600",
+      "response": {
+        "status": "success",
+        "data": {
+          "resultType": "vector",
+          "result": [
+            {
+              "metric": {},
+              "value": [
+                1795689852.905,
+                "4.917471649504337"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "alerts": {
+    "status": "success",
+    "data": {
+      "alerts": [
+        {
+          "labels": {
+            "alertname": "LLMCostBurnRateHigh",
+            "severity": "warning"
+          },
+          "annotations": {
+            "description": "Tốc độ chi tiêu hiện tại: $4.98/giờ",
+            "summary": "Chi phí LLM đang vượt $2/giờ"
+          },
+          "state": "firing",
+          "activeAt": "2026-11-26T10:38:52.571501534Z",
+          "value": "4.981106741409251e+00"
+        }
+      ]
+    }
+  },
+  "targets": {
+    "status": "success",
+    "data": {
+      "activeTargets": [
+        {
+          "discoveredLabels": {
+            "__address__": "172.18.0.4:8000",
+            "__always_scrape_classic_histograms__": "false",
+            "__convert_classic_histograms_to_nhcb__": "false",
+            "__meta_dns_name": "agent",
+            "__metrics_path__": "/metrics",
+            "__scheme__": "http",
+            "__scrape_interval__": "5s",
+            "__scrape_native_histograms__": "false",
+            "__scrape_timeout__": "5s",
+            "job": "agent"
+          },
+          "labels": {
+            "instance": "172.18.0.4:8000",
+            "job": "agent"
+          },
+          "scrapePool": "agent",
+          "scrapeUrl": "http://172.18.0.4:8000/metrics",
+          "globalUrl": "http://172.18.0.4:8000/metrics",
+          "lastError": "",
+          "lastScrape": "2026-11-26T10:44:10.498439874Z",
+          "lastScrapeDuration": 0.011427904,
+          "health": "up",
+          "scrapeInterval": "5s",
+          "scrapeTimeout": "5s"
+        },
+        {
+          "discoveredLabels": {
+            "__address__": "172.18.0.8:8000",
+            "__always_scrape_classic_histograms__": "false",
+            "__convert_classic_histograms_to_nhcb__": "false",
+            "__meta_dns_name": "agent",
+            "__metrics_path__": "/metrics",
+            "__scheme__": "http",
+            "__scrape_interval__": "5s",
+            "__scrape_native_histograms__": "false",
+            "__scrape_timeout__": "5s",
+            "job": "agent"
+          },
+          "labels": {
+            "instance": "172.18.0.8:8000",
+            "job": "agent"
+          },
+          "scrapePool": "agent",
+          "scrapeUrl": "http://172.18.0.8:8000/metrics",
+          "globalUrl": "http://172.18.0.8:8000/metrics",
+          "lastError": "",
+          "lastScrape": "2026-11-26T10:44:10.985108193Z",
+          "lastScrapeDuration": 0.003401773,
+          "health": "up",
+          "scrapeInterval": "5s",
+          "scrapeTimeout": "5s"
+        },
+        {
+          "discoveredLabels": {
+            "__address__": "localhost:9090",
+            "__always_scrape_classic_histograms__": "false",
+            "__convert_classic_histograms_to_nhcb__": "false",
+            "__metrics_path__": "/metrics",
+            "__scheme__": "http",
+            "__scrape_interval__": "5s",
+            "__scrape_native_histograms__": "false",
+            "__scrape_timeout__": "5s",
+            "job": "prometheus"
+          },
+          "labels": {
+            "instance": "localhost:9090",
+            "job": "prometheus"
+          },
+          "scrapePool": "prometheus",
+          "scrapeUrl": "http://localhost:9090/metrics",
+          "globalUrl": "http://500021d00178:9090/metrics",
+          "lastError": "",
+          "lastScrape": "2026-11-26T10:44:10.595683404Z",
+          "lastScrapeDuration": 0.017453435,
+          "health": "up",
+          "scrapeInterval": "5s",
+          "scrapeTimeout": "5s"
+        }
+      ],
+      "droppedTargets": [],
+      "droppedTargetCounts": {
+        "agent": 0,
+        "prometheus": 0
+      }
+    }
+  }
+}

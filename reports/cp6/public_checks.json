@@ -1,0 +1,59 @@
+{
+  "checked_at_utc": "2026-11-26T09:57:40.295244+00:00",
+  "base_url": "https://agent-production-49b4e6b2.up.railway.app",
+  "checks": [
+    {
+      "name": "health",
+      "method": "GET",
+      "path": "/health",
+      "expected_status": 200,
+      "status": 200,
+      "body": {
+        "status": "ok",
+        "environment": "production",
+        "version": "1.0.0"
+      },
+      "passed": true
+    },
+    {
+      "name": "ready",
+      "method": "GET",
+      "path": "/ready",
+      "expected_status": 200,
+      "status": 200,
+      "body": {
+        "ready": true
+      },
+      "passed": true
+    },
+    {
+      "name": "ask_without_key",
+      "method": "POST",
+      "path": "/ask",
+      "expected_status": 401,
+      "status": 401,
+      "body": {
+        "detail": "Missing or invalid API key"
+      },
+      "passed": true
+    },
+    {
+      "name": "ask_with_key",
+      "method": "POST",
+      "path": "/ask",
+      "expected_status": 200,
+      "status": 200,
+      "body": {
+        "question": "Hello",
+        "answer": "Tôi là AI agent được deploy lên cloud. Câu hỏi của bạn đã được nhận.",
+        "usage": {
+          "input_tokens": 2,
+          "output_tokens": 30,
+          "cost_usd": 1.83e-05
+        }
+      },
+      "passed": true
+    }
+  ],
+  "passed": true
+}

@@ -1,0 +1,14 @@
+{
+  "06-lab-complete/app/main.py": "dd28fdda06ae85d1dcc6ff6c6697dc4d7ba68b9093747a3d3126b45955425d47",
+  "06-lab-complete/app/config.py": "b14381255a960e01440b9fd4f21d15482f7a9359c493e2f8ddc5b0053a96cde1",
+  "06-lab-complete/app/auth.py": "f604ecaeb6c2f737803c2dfe9bdd35f69f80eb932e54f19810ae2d704e0d47bc",
+  "06-lab-complete/app/redis_client.py": "f474421ce4c028e1c2f536108d6c0f183b89acdb0e401baf946fe8c8c69a94da",
+  "06-lab-complete/app/rate_limiter.py": "ef3d53df87a7b3939dbbfc605b3e59d4d8c1847d565795f6b16bb1ca268f49f4",
+  "06-lab-complete/app/cost_guard.py": "baadccddb89f69d2d6b44402ae457b2dcd7657624d4e31e76d43ee47f63011a9",
+  "06-lab-complete/Dockerfile": "23358d880eb40757d8688aea5ef183be3ef439264c42d8271bea944e240a93be",
+  "06-lab-complete/docker-compose.yml": "d694b186470cc391e3c54230b74174caa8946c58716bb0deb7e7cd99bd933141",
+  "06-lab-complete/.dockerignore": "855a55e2d062efaa60de6dba0bd942f010cebfd9545015a009db80bfc204aa1f",
+  "06-lab-complete/.env.example": "ec86c2cba08b9bb6ee4273a8c814e322085f23039eb46c5880ea1bdf011a8505",
+  "06-lab-complete/railway.toml": "b85be63fb0962eb2e1e1d55bfd8808aaffa3e73e94272af781676876378e4767",
+  "06-lab-complete/render.yaml": "6d6e95e71403cc6e0aa423e2195b16e19b90a0997736ab2e5a597884a9850ef6"
+}

@@ -1,0 +1,7 @@
+HTTP/1.1 200 OK
+date: Thu, 26 Nov 2026 08:55:05 GMT
+server: uvicorn
+content-length: 37
+content-type: application/json
+
+{"ready":true,"in_flight_requests":1}

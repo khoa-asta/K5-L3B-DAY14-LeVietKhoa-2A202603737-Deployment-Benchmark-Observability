@@ -1,0 +1,5 @@
+PID                 PPID                COMMAND
+40265               40241               /opt/venv/bin/python /opt/venv/bin/uvicorn app.main:app --host 0.0.0.0 --port 39707 --workers 2 --timeout-graceful-shutdown 5
+40325               40265               /opt/venv/bin/python -B -c from multiprocessing.resource_tracker import main;main(6)
+40326               40265               /opt/venv/bin/python -B -c from multiprocessing.spawn import spawn_main; spawn_main(tracker_fd=7, pipe_handle=9) --multiprocessing-fork
+40327               40265               /opt/venv/bin/python -B -c from multiprocessing.spawn import spawn_main; spawn_main(tracker_fd=7, pipe_handle=13) --multiprocessing-fork

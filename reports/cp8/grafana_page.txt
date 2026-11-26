@@ -1,0 +1,54 @@
+2026-11-26 10:39:12 to 2026-11-26 10:44:12
+Refresh
+5s
+
+Day 14 — Benchmark & Observability. Dashboard này đọc metrics từ Prometheus (scrape /metrics mỗi 5s).
+🔍 Traces: Jaeger UI · 🚨 Alerts: Prometheus /alerts · 🐝 Load test: Locust · Chạy load test rồi quan sát các panel thay đổi.
+
+🚦 Golden Signals — POST /ask
+Traffic (req/s)
+18.8 req/s
+Error rate
+0.89%
+Latency p95
+293.09 ms
+Saturation (in-flight)
+4
+Instances up
+2
+LLM cost (1h)
+$0.6267
+⏱️ Latency & Traffic
+Latency /ask — p50 / p95 / p99
+p50
+p95
+p99
+avg
+Requests/s theo status code
+200
+503
+🤖 LLM — latency, token, cost
+LLM latency p95 theo model
+mock-llm-small
+Tokens/s
+input
+output
+Cost burn rate (USD/giờ)
+USD/giờ
+LLM calls theo kết quả
+error
+ok
+Retrieval hit ratio (agent v2)
+hit ratio
+Requests/s theo instance
+172.18.0.4:8000
+172.18.0.8:8000
+172.18.0.9:8000
+Phiên bản đang chạy
+Model
+Agent version
+Số instance
+mock-llm-small
+v2
+2
+Powered by

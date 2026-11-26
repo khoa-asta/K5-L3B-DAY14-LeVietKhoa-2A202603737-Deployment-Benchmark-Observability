@@ -1,0 +1,134 @@
+{
+  "run_at_utc": "2026-11-26T08:41:19.362858+00:00",
+  "base_url": "http://127.0.0.1:8000",
+  "python": "3.12.3",
+  "versions": {
+    "fastapi": "0.115.0",
+    "uvicorn": "0.30.0",
+    "PyJWT": "2.15.1",
+    "pydantic": "2.14.4"
+  },
+  "checks": [
+    {
+      "file": "develop_health.http",
+      "status": 200
+    },
+    {
+      "file": "develop_missing_key_agent.http",
+      "status": 401
+    },
+    {
+      "file": "develop_valid_key.http",
+      "status": 200
+    },
+    {
+      "file": "develop_invalid_key.http",
+      "status": 403
+    },
+    {
+      "file": "production_health.http",
+      "status": 200
+    },
+    {
+      "file": "production_missing_token.http",
+      "status": 401
+    },
+    {
+      "file": "production_invalid_token.http",
+      "status": 403
+    },
+    {
+      "file": "production_invalid_login.http",
+      "status": 401
+    },
+    {
+      "file": "production_token_redacted.http",
+      "status": 200
+    },
+    {
+      "file": "production_valid_token.http",
+      "status": 200
+    },
+    {
+      "file": "production_rate_limited.http",
+      "status": 429
+    },
+    {
+      "file": "production_usage.http",
+      "status": 200
+    }
+  ],
+  "server_launch": "python -m uvicorn app:app --host 127.0.0.1 --port PORT --workers 1; sequential develop/production, no reloader",
+  "secret_handling": "Random local-only API key and JWT signing secret; JWT values kept in memory and redacted from saved token response.",
+  "user_evidence": {
+    "file": "develop_missing_key.http",
+    "status": 401,
+    "provenance": "Already present from the user terminal run; preserved byte-for-byte."
+  },
+  "develop_exit_code": -15,
+  "rate_limit": {
+    "requests": 20,
+    "statuses": [
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      429,
+      429,
+      429,
+      429,
+      429,
+      429,
+      429,
+      429,
+      429,
+      429
+    ],
+    "successful": 10,
+    "limited": 10,
+    "algorithm": "Sliding window using an in-memory deque of individual timestamps",
+    "user_limit": 10,
+    "window_seconds": 60
+  },
+  "usage": {
+    "user_id": "student",
+    "date": "2026-11-26",
+    "requests": 10,
+    "input_tokens": 60,
+    "output_tokens": 308,
+    "cost_usd": 0.000194,
+    "budget_usd": 1.0,
+    "budget_remaining_usd": 0.999806,
+    "budget_used_pct": 0.0
+  },
+  "production_exit_code": -15,
+  "cost_guard_checks": [
+    {
+      "case": "user_budget",
+      "method": "Direct CostGuard call in a separate process with synthetic token usage; not an HTTP request",
+      "input_tokens": 1000,
+      "output_tokens": 1000,
+      "cost_usd": 0.00075,
+      "daily_budget_usd": 1e-06,
+      "global_daily_budget_usd": 10.0,
+      "exception_status_code": 402
+    },
+    {
+      "case": "global_budget",
+      "method": "Direct CostGuard call in a separate process with synthetic token usage; not an HTTP request",
+      "input_tokens": 1000,
+      "output_tokens": 1000,
+      "cost_usd": 0.00075,
+      "daily_budget_usd": 1.0,
+      "global_daily_budget_usd": 1e-06,
+      "exception_status_code": 503
+    }
+  ],
+  "owned_servers_stopped": true
+}

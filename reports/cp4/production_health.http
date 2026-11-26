@@ -1,0 +1,9 @@
+HTTP/1.1 200 OK
+Server: nginx/1.31.10
+Date: Thu, 26 Nov 2026 09:02:55 GMT
+Content-Type: application/json
+Content-Length: 109
+Connection: keep-alive
+X-Served-By: 172.18.0.5:8000
+
+{"status":"ok","instance_id":"instance-65dc1c","uptime_seconds":2.6,"storage":"redis","redis_connected":true}

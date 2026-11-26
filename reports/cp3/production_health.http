@@ -1,0 +1,11 @@
+HTTP/1.1 200 OK
+date: Thu, 26 Nov 2026 08:41:21 GMT
+server: uvicorn
+content-length: 124
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+x-xss-protection: 1; mode=block
+referrer-policy: strict-origin-when-cross-origin
+
+{"status":"ok","uptime_seconds":0.2,"security":"JWT + RateLimit + CostGuard","timestamp":"2026-11-26T08:41:21.347774+00:00"}

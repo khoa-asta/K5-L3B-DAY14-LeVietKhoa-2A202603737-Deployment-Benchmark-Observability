@@ -1,0 +1,314 @@
+{
+  "captured_at": "2026-11-26T10:48:33.140415+00:00",
+  "queries": {
+    "rps": {
+      "promql": "sum(rate(http_requests_total{job=\"agent\",route=\"/ask\"}[1m]))",
+      "response": {
+        "status": "success",
+        "data": {
+          "resultType": "vector",
+          "result": [
+            {
+              "metric": {},
+              "value": [
+                1795690113.141,
+                "15.489827325437316"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "p95_seconds": {
+      "promql": "histogram_quantile(.95,sum by(le)(rate(http_request_duration_seconds_bucket{job=\"agent\",route=\"/ask\"}[1m])))",
+      "response": {
+        "status": "success",
+        "data": {
+          "resultType": "vector",
+          "result": [
+            {
+              "metric": {},
+              "value": [
+                1795690113.144,
+                "1.9044304280068793"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "avg_seconds": {
+      "promql": "sum(rate(http_request_duration_seconds_sum{job=\"agent\",route=\"/ask\"}[1m])) / sum(rate(http_request_duration_seconds_count{job=\"agent\",route=\"/ask\"}[1m]))",
+      "response": {
+        "status": "success",
+        "data": {
+          "resultType": "vector",
+          "result": [
+            {
+              "metric": {},
+              "value": [
+                1795690113.147,
+                "0.614370521105225"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "error_rate": {
+      "promql": "sum(rate(http_requests_total{job=\"agent\",route=\"/ask\",status=~\"5..\"}[1m])) / sum(rate(http_requests_total{job=\"agent\",route=\"/ask\"}[1m]))",
+      "response": {
+        "status": "success",
+        "data": {
+          "resultType": "vector",
+          "result": [
+            {
+              "metric": {},
+              "value": [
+                1795690113.149,
+                "0.20750593392127178"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "per_instance_rps": {
+      "promql": "sum by(instance)(rate(http_requests_total{job=\"agent\",route=\"/ask\"}[1m]))",
+      "response": {
+        "status": "success",
+        "data": {
+          "resultType": "vector",
+          "result": [
+            {
+              "metric": {
+                "instance": "172.18.0.4:8000"
+              },
+              "value": [
+                1795690113.152,
+                "7.744781248397189"
+              ]
+            },
+            {
+              "metric": {
+                "instance": "172.18.0.8:8000"
+              },
+              "value": [
+                1795690113.152,
+                "7.7450460770401275"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "llm_tokens_per_second": {
+      "promql": "sum by(type)(rate(llm_tokens_total{job=\"agent\"}[1m]))",
+      "response": {
+        "status": "success",
+        "data": {
+          "resultType": "vector",
+          "result": [
+            {
+              "metric": {
+                "type": "input"
+              },
+              "value": [
+                1795690113.154,
+                "948.2128728725797"
+              ]
+            },
+            {
+              "metric": {
+                "type": "output"
+              },
+              "value": [
+                1795690113.154,
+                "494.7851856771156"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "instances_up": {
+      "promql": "sum(up{job=\"agent\"})",
+      "response": {
+        "status": "success",
+        "data": {
+          "resultType": "vector",
+          "result": [
+            {
+              "metric": {},
+              "value": [
+                1795690113.157,
+                "2"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "llm_p95_seconds": {
+      "promql": "histogram_quantile(.95,sum by(le)(rate(llm_request_duration_seconds_bucket{job=\"agent\"}[1m])))",
+      "response": {
+        "status": "success",
+        "data": {
+          "resultType": "vector",
+          "result": [
+            {
+              "metric": {},
+              "value": [
+                1795690113.159,
+                "1.924261681297768"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "cost_usd_per_hour": {
+      "promql": "sum(rate(llm_cost_usd_total{job=\"agent\"}[5m]))*3600",
+      "response": {
+        "status": "success",
+        "data": {
+          "resultType": "vector",
+          "result": [
+            {
+              "metric": {},
+              "value": [
+                1795690113.161,
+                "1.7686834322388847"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "alerts": {
+    "status": "success",
+    "data": {
+      "alerts": [
+        {
+          "labels": {
+            "alertname": "AgentHighErrorRate",
+            "severity": "critical"
+          },
+          "annotations": {
+            "description": "Error rate hiện tại: 21% (SLO: < 5%)",
+            "summary": "Error rate /ask vượt 5%"
+          },
+          "state": "firing",
+          "activeAt": "2026-11-26T10:45:07.401817116Z",
+          "value": "2.0996030156641243e-01"
+        },
+        {
+          "labels": {
+            "alertname": "AgentHighLatencyP95",
+            "severity": "warning"
+          },
+          "annotations": {
+            "description": "p95 hiện tại: 1.903s (SLO: < 1s)",
+            "summary": "p95 latency /ask vượt 1 giây"
+          },
+          "state": "firing",
+          "activeAt": "2026-11-26T10:46:32.401817116Z",
+          "value": "1.9033153376154888e+00"
+        }
+      ]
+    }
+  },
+  "targets": {
+    "status": "success",
+    "data": {
+      "activeTargets": [
+        {
+          "discoveredLabels": {
+            "__address__": "172.18.0.8:8000",
+            "__always_scrape_classic_histograms__": "false",
+            "__convert_classic_histograms_to_nhcb__": "false",
+            "__meta_dns_name": "agent",
+            "__metrics_path__": "/metrics",
+            "__scheme__": "http",
+            "__scrape_interval__": "5s",
+            "__scrape_native_histograms__": "false",
+            "__scrape_timeout__": "5s",
+            "job": "agent"
+          },
+          "labels": {
+            "instance": "172.18.0.8:8000",
+            "job": "agent"
+          },
+          "scrapePool": "agent",
+          "scrapeUrl": "http://172.18.0.8:8000/metrics",
+          "globalUrl": "http://172.18.0.8:8000/metrics",
+          "lastError": "",
+          "lastScrape": "2026-11-26T10:48:32.854965761Z",
+          "lastScrapeDuration": 0.010390129,
+          "health": "up",
+          "scrapeInterval": "5s",
+          "scrapeTimeout": "5s"
+        },
+        {
+          "discoveredLabels": {
+            "__address__": "172.18.0.4:8000",
+            "__always_scrape_classic_histograms__": "false",
+            "__convert_classic_histograms_to_nhcb__": "false",
+            "__meta_dns_name": "agent",
+            "__metrics_path__": "/metrics",
+            "__scheme__": "http",
+            "__scrape_interval__": "5s",
+            "__scrape_native_histograms__": "false",
+            "__scrape_timeout__": "5s",
+            "job": "agent"
+          },
+          "labels": {
+            "instance": "172.18.0.4:8000",
+            "job": "agent"
+          },
+          "scrapePool": "agent",
+          "scrapeUrl": "http://172.18.0.4:8000/metrics",
+          "globalUrl": "http://172.18.0.4:8000/metrics",
+          "lastError": "",
+          "lastScrape": "2026-11-26T10:48:32.368287647Z",
+          "lastScrapeDuration": 0.003131294,
+          "health": "up",
+          "scrapeInterval": "5s",
+          "scrapeTimeout": "5s"
+        },
+        {
+          "discoveredLabels": {
+            "__address__": "localhost:9090",
+            "__always_scrape_classic_histograms__": "false",
+            "__convert_classic_histograms_to_nhcb__": "false",
+            "__metrics_path__": "/metrics",
+            "__scheme__": "http",
+            "__scrape_interval__": "5s",
+            "__scrape_native_histograms__": "false",
+            "__scrape_timeout__": "5s",
+            "job": "prometheus"
+          },
+          "labels": {
+            "instance": "localhost:9090",
+            "job": "prometheus"
+          },
+          "scrapePool": "prometheus",
+          "scrapeUrl": "http://localhost:9090/metrics",
+          "globalUrl": "http://500021d00178:9090/metrics",
+          "lastError": "",
+          "lastScrape": "2026-11-26T10:48:31.365828984Z",
+          "lastScrapeDuration": 0.005602967,
+          "health": "up",
+          "scrapeInterval": "5s",
+          "scrapeTimeout": "5s"
+        }
+      ],
+      "droppedTargets": [],
+      "droppedTargetCounts": {
+        "agent": 0,
+        "prometheus": 0
+      }
+    }
+  }
+}

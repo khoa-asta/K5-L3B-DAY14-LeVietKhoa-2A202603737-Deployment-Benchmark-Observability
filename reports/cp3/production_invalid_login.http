@@ -1,0 +1,11 @@
+HTTP/1.1 401 Unauthorized
+date: Thu, 26 Nov 2026 08:41:21 GMT
+server: uvicorn
+content-length: 32
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+x-xss-protection: 1; mode=block
+referrer-policy: strict-origin-when-cross-origin
+
+{"detail":"Invalid credentials"}

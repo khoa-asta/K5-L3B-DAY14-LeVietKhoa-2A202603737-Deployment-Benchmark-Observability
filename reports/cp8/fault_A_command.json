@@ -1,0 +1,22 @@
+{
+  "args": [
+    "docker",
+    "compose",
+    "-p",
+    "k5-day14-observability",
+    "up",
+    "-d",
+    "--no-deps",
+    "--scale",
+    "agent=2",
+    "agent"
+  ],
+  "started_at": "2026-11-26T10:44:43.547395+00:00",
+  "finished_at": "2026-11-26T10:44:45.945920+00:00",
+  "elapsed_s": 2.399,
+  "exit_code": 0,
+  "env": {
+    "MOCK_ERROR_RATE": "0.2",
+    "MOCK_SLOW_RATE": "0.03"
+  }
+}

@@ -1,0 +1,11 @@
+HTTP/1.1 200 OK
+date: Thu, 26 Nov 2026 08:41:22 GMT
+server: uvicorn
+content-length: 184
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+x-xss-protection: 1; mode=block
+referrer-policy: strict-origin-when-cross-origin
+
+{"user_id":"student","date":"2026-11-26","requests":10,"input_tokens":60,"output_tokens":308,"cost_usd":0.000194,"budget_usd":1.0,"budget_remaining_usd":0.999806,"budget_used_pct":0.0}

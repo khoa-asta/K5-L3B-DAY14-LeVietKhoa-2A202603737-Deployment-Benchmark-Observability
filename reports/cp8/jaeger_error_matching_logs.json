@@ -1,0 +1,27 @@
+[
+  {
+    "ts": "2026-11-26T10:46:31.865897+00:00",
+    "level": "INFO",
+    "service": "observable-agent",
+    "instance": "aa11f115c56c",
+    "event": "llm_error",
+    "trace_id": "391990d8cd269552a29e4642dd03c0e0",
+    "span_id": "d0ec0eed9c105408",
+    "request_id": "9ea4655fc060",
+    "error": "Upstream LLM error: 503 Service Unavailable (mock)"
+  },
+  {
+    "ts": "2026-11-26T10:46:31.866257+00:00",
+    "level": "INFO",
+    "service": "observable-agent",
+    "instance": "aa11f115c56c",
+    "event": "http_request",
+    "trace_id": "391990d8cd269552a29e4642dd03c0e0",
+    "span_id": "d0ec0eed9c105408",
+    "request_id": "9ea4655fc060",
+    "method": "POST",
+    "route": "/ask",
+    "status": 503,
+    "ms": 96.8
+  }
+]

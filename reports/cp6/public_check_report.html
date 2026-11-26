@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>CP6 public API verification</title>
+<style>body{font:17px Arial,sans-serif;background:#f5f7fb;color:#182638;margin:40px;max-width:1100px}main{background:white;padding:32px;border:1px solid #dce3ec;border-radius:12px}h1{margin-top:0}p{line-height:1.5}table{border-collapse:collapse;width:100%;margin:24px 0}td,th{padding:14px;text-align:left;border-bottom:1px solid #dce3ec}th{background:#edf3f9}td:last-child{font-weight:bold;color:#157345}pre{padding:16px;background:#f3f6fa;border-radius:6px;white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px}.note{font-size:14px;color:#526275}</style><main>
+<h1>CP6 — Public API verification</h1><p><strong>Live service:</strong> https://agent-production-49b4e6b2.up.railway.app</p>
+<p><strong>Checked at (UTC):</strong> 2026-11-26T09:57:40.295244+00:00</p>
+<table><thead><tr><th>Request</th><th>Case</th><th>HTTP status</th><th>Result</th></tr></thead><tbody><tr><td>GET /health</td><td>health</td><td>200</td><td>PASS</td></tr><tr><td>GET /ready</td><td>ready</td><td>200</td><td>PASS</td></tr><tr><td>POST /ask</td><td>ask_without_key</td><td>401</td><td>PASS</td></tr><tr><td>POST /ask</td><td>ask_with_key</td><td>200</td><td>PASS</td></tr></tbody></table>
+<p class="note">Rendered report of real HTTP checks from reports/cp6/public_checks.json. This is a test-results report, not a Railway dashboard. API keys are omitted.</p><h3>health</h3><pre>{
+  &quot;status&quot;: &quot;ok&quot;,
+  &quot;environment&quot;: &quot;production&quot;,
+  &quot;version&quot;: &quot;1.0.0&quot;
+}</pre><h3>ready</h3><pre>{
+  &quot;ready&quot;: true
+}</pre><h3>ask_without_key</h3><pre>{
+  &quot;detail&quot;: &quot;Missing or invalid API key&quot;
+}</pre><h3>ask_with_key</h3><pre>{
+  &quot;question&quot;: &quot;Hello&quot;,
+  &quot;answer&quot;: &quot;Tôi là AI agent được deploy lên cloud. Câu hỏi của bạn đã được nhận.&quot;,
+  &quot;usage&quot;: {
+    &quot;input_tokens&quot;: 2,
+    &quot;output_tokens&quot;: 30,
+    &quot;cost_usd&quot;: 1.83e-05
+  }
+}</pre></main></html>

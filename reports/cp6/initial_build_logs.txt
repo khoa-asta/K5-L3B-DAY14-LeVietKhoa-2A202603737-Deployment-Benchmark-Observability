@@ -1,0 +1,42 @@
+fetched snapshot sha256:aa4f39755186ae6c5e9930dd57a8eef20fd79f0be5726ec108b8751b4dedd975 (63 kB bytes)
+[INFO] fetching snapshot
+[INFO] unpacking archive
+[INFO] [internal] load build definition from Dockerfile
+[INFO] [internal] load build definition from Dockerfile
+[INFO] [internal] load build definition from Dockerfile
+[INFO] [internal] load build definition from Dockerfile
+[INFO] [internal] load metadata for docker.io/library/python:3.11-slim@sha256:61e01f72680f86a5279ad510818ab7b2ee9f049822589d4e34e33e044360356c
+[INFO] [internal] load metadata for docker.io/library/python:3.11-slim@sha256:61e01f72680f86a5279ad510818ab7b2ee9f049822589d4e34e33e044360356c
+[INFO] [internal] load .dockerignore
+[INFO] [internal] load .dockerignore
+[INFO] [internal] load .dockerignore
+[INFO] [internal] load .dockerignore
+[INFO] importing cache manifest from s3:9030405925439967209
+[INFO] [runtime 6/6] COPY --chown=appuser:appuser utils/ ./utils/
+[INFO] [runtime 5/6] COPY --chown=appuser:appuser app/ ./app/
+[INFO] [runtime 4/6] COPY --from=builder /opt/venv /opt/venv
+[INFO] [builder 5/5] RUN pip install --no-cache-dir -r requirements.txt
+[INFO] [builder 4/5] COPY requirements.txt .
+[INFO] [internal] load build context
+[INFO] [builder 3/5] RUN python -m venv /opt/venv
+[INFO] [builder 2/5] WORKDIR /build
+[INFO] [runtime 3/6] WORKDIR /app
+[INFO] [runtime 2/6] RUN groupadd --gid 10001 appuser     && useradd --uid 10001 --gid appuser --no-create-home --home-dir /app appuser
+[INFO] [builder 1/5] FROM docker.io/library/python:3.11-slim@sha256:61e01f72680f86a5279ad510818ab7b2ee9f049822589d4e34e33e044360356c
+[INFO] [internal] load build context
+[INFO] [builder 1/5] FROM docker.io/library/python:3.11-slim@sha256:61e01f72680f86a5279ad510818ab7b2ee9f049822589d4e34e33e044360356c
+[INFO] [builder 1/5] FROM docker.io/library/python:3.11-slim@sha256:61e01f72680f86a5279ad510818ab7b2ee9f049822589d4e34e33e044360356c
+[INFO] importing cache manifest from s3:9030405925439967209
+[INFO] [internal] load build context
+[INFO] [builder 1/5] FROM docker.io/library/python:3.11-slim@sha256:61e01f72680f86a5279ad510818ab7b2ee9f049822589d4e34e33e044360356c
+[INFO] [builder 1/5] FROM docker.io/library/python:3.11-slim@sha256:61e01f72680f86a5279ad510818ab7b2ee9f049822589d4e34e33e044360356c
+[INFO] [builder 1/5] FROM docker.io/library/python:3.11-slim@sha256:61e01f72680f86a5279ad510818ab7b2ee9f049822589d4e34e33e044360356c
+[ERRO] [internal] load build context
+[INFO] [builder 1/5] FROM docker.io/library/python:3.11-slim@sha256:61e01f72680f86a5279ad510818ab7b2ee9f049822589d4e34e33e044360356c
+Build Failed: build daemon returned an error < failed to solve: Internal: rpc error: code = Internal desc = rpc error: code = Internal desc = header key "exclude-patterns" contains value with non-printable ASCII characters >
+
+This session is missing Railway's agent tooling. That includes Railway skills (use-railway) and the Railway MCP server, which provides tooling for deployments, logs, status, and docs.
+Setup: `railway setup agent`
+warning: Config as Code (railway.json / railway.toml) is deprecated. Prefer Infrastructure as Code (.railway/railway.ts). Run `railway config migrate` or see https://docs.railway.com/infrastructure-as-code#migrating-from-config-as-code
+  → Migrate: `railway config migrate` — https://docs.railway.com/infrastructure-as-code#migrating-from-config-as-code
+  Existing files keep working until 2026-12-01.

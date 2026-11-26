@@ -1,0 +1,7 @@
+HTTP/1.1 422 Unprocessable Entity
+date: Thu, 26 Nov 2026 09:13:20 GMT
+server: uvicorn
+content-length: 148
+content-type: application/json
+
+{"detail":[{"type":"string_too_short","loc":["body","question"],"msg":"String should have at least 1 character","input":"","ctx":{"min_length":1}}]}

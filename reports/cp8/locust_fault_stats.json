@@ -1,0 +1,92 @@
+{
+  "current_fail_per_sec": 3.3,
+  "current_response_time_percentiles": {
+    "response_time_percentile_0.5": 200,
+    "response_time_percentile_0.95": 1700
+  },
+  "current_rps": 18.1,
+  "errors": [
+    {
+      "error": "HTTPError('503 Server Error: Service Unavailable for url: /ask')",
+      "first_seen": 1795689787.0925102,
+      "last_seen": 1795690222.1508906,
+      "method": "POST",
+      "name": "/ask",
+      "occurrences": 1072
+    },
+    {
+      "error": "HTTPError('502 Server Error: Bad Gateway for url: /ask')",
+      "first_seen": 1795689884.4918904,
+      "last_seen": 1795689981.188816,
+      "method": "POST",
+      "name": "/ask",
+      "occurrences": 491
+    },
+    {
+      "error": "HTTPError('502 Server Error: Bad Gateway for url: /health')",
+      "first_seen": 1795689884.6131642,
+      "last_seen": 1795689980.5727124,
+      "method": "GET",
+      "name": "/health",
+      "occurrences": 31
+    }
+  ],
+  "fail_ratio": 0.18857210457825624,
+  "state": "running",
+  "stats": [
+    {
+      "avg_content_length": 346.21176167139544,
+      "avg_response_time": 396.05380947136945,
+      "current_fail_per_sec": 3.3,
+      "current_rps": 16.4,
+      "max_response_time": 1958.0,
+      "median_response_time": 200,
+      "method": "POST",
+      "min_response_time": 1.0,
+      "name": "/ask",
+      "num_failures": 1563,
+      "num_requests": 7754,
+      "response_time_percentile_0.95": 1700,
+      "response_time_percentile_0.99": 1700,
+      "total_fail_per_sec": 3.5394235311713955,
+      "total_rps": 17.55898276436532
+    },
+    {
+      "avg_content_length": 83.41487839771102,
+      "avg_response_time": 6.660489143078577,
+      "current_fail_per_sec": 0.0,
+      "current_rps": 1.7,
+      "max_response_time": 39.0,
+      "median_response_time": 5,
+      "method": "GET",
+      "min_response_time": 2.0,
+      "name": "/health",
+      "num_failures": 31,
+      "num_requests": 699,
+      "response_time_percentile_0.95": 14,
+      "response_time_percentile_0.99": 25,
+      "total_fail_per_sec": 0.07019969895477496,
+      "total_rps": 1.5828899861092804
+    },
+    {
+      "avg_content_length": 324.48042115225365,
+      "avg_response_time": 363.85388862557807,
+      "current_fail_per_sec": 3.3,
+      "current_rps": 18.1,
+      "max_response_time": 1958.0,
+      "median_response_time": 190,
+      "method": "",
+      "min_response_time": 1.0,
+      "name": "Aggregated",
+      "num_failures": 1594,
+      "num_requests": 8453,
+      "response_time_percentile_0.95": 1700,
+      "response_time_percentile_0.99": 1700,
+      "total_fail_per_sec": 3.60962323012617,
+      "total_rps": 19.141872750474604
+    }
+  ],
+  "total_fail_per_sec": 3.60962323012617,
+  "total_rps": 19.141872750474604,
+  "user_count": 30
+}

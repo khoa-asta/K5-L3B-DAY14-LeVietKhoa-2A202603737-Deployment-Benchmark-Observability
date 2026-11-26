@@ -1,0 +1,68 @@
+[
+  {
+    "Id": "sha256:a5f444093032927a4b0130a70e17fc3055edb6b7072f1f69779be7d906501604",
+    "RepoTags": [
+      "k5-day14-observability-agent:latest"
+    ],
+    "RepoDigests": [
+      "k5-day14-observability-agent@sha256:a5f444093032927a4b0130a70e17fc3055edb6b7072f1f69779be7d906501604"
+    ],
+    "Architecture": "amd64",
+    "Os": "linux"
+  },
+  {
+    "Id": "sha256:a8b39bd9cf0f83869a2162827a0caf6137ddf759d50a171451b335cecc87d236",
+    "RepoTags": [
+      "nginx:1.28-alpine"
+    ],
+    "RepoDigests": [
+      "nginx@sha256:a8b39bd9cf0f83869a2162827a0caf6137ddf759d50a171451b335cecc87d236"
+    ],
+    "Architecture": "amd64",
+    "Os": "linux"
+  },
+  {
+    "Id": "sha256:e04987641b57704f408e31f6373ba4138ecf27cb4a165d24aabb6c38fddd0f06",
+    "RepoTags": [
+      "prom/prometheus:v3.16.0"
+    ],
+    "RepoDigests": [
+      "prom/prometheus@sha256:e04987641b57704f408e31f6373ba4138ecf27cb4a165d24aabb6c38fddd0f06"
+    ],
+    "Architecture": "amd64",
+    "Os": "linux"
+  },
+  {
+    "Id": "sha256:dbbc38ea21103cefb50396340cd88afec779c7e070b0a7bf5a75b4ce46651d3f",
+    "RepoTags": [
+      "grafana/grafana:13.2.4"
+    ],
+    "RepoDigests": [
+      "grafana/grafana@sha256:dbbc38ea21103cefb50396340cd88afec779c7e070b0a7bf5a75b4ce46651d3f"
+    ],
+    "Architecture": "amd64",
+    "Os": "linux"
+  },
+  {
+    "Id": "sha256:3823829974ccfc2485d2e48b165579091f32295022ae80ca49704e2f4834116e",
+    "RepoTags": [
+      "jaegertracing/jaeger:2.23.0"
+    ],
+    "RepoDigests": [
+      "jaegertracing/jaeger@sha256:3823829974ccfc2485d2e48b165579091f32295022ae80ca49704e2f4834116e"
+    ],
+    "Architecture": "amd64",
+    "Os": "linux"
+  },
+  {
+    "Id": "sha256:90fdf5b9632e67bb556d17784095652871be68318c5074731d911d4caaa42cc3",
+    "RepoTags": [
+      "locustio/locust:2.47.0"
+    ],
+    "RepoDigests": [
+      "locustio/locust@sha256:90fdf5b9632e67bb556d17784095652871be68318c5074731d911d4caaa42cc3"
+    ],
+    "Architecture": "amd64",
+    "Os": "linux"
+  }
+]

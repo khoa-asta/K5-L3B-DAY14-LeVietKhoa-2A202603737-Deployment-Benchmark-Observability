@@ -1,0 +1,7 @@
+HTTP/1.1 200 OK
+date: Thu, 26 Nov 2026 08:55:05 GMT
+server: uvicorn
+content-length: 103
+content-type: application/json
+
+{"answer":"Tôi là AI agent được deploy lên cloud. Câu hỏi của bạn đã được nhận."}

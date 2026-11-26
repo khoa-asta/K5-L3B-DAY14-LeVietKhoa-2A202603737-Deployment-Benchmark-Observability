@@ -1,0 +1,22 @@
+[
+  {
+    "case": "user_budget",
+    "method": "Direct CostGuard call in a separate process with synthetic token usage; not an HTTP request",
+    "input_tokens": 1000,
+    "output_tokens": 1000,
+    "cost_usd": 0.00075,
+    "daily_budget_usd": 1e-06,
+    "global_daily_budget_usd": 10.0,
+    "exception_status_code": 402
+  },
+  {
+    "case": "global_budget",
+    "method": "Direct CostGuard call in a separate process with synthetic token usage; not an HTTP request",
+    "input_tokens": 1000,
+    "output_tokens": 1000,
+    "cost_usd": 0.00075,
+    "daily_budget_usd": 1.0,
+    "global_daily_budget_usd": 1e-06,
+    "exception_status_code": 503
+  }
+]

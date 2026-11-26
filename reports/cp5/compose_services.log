@@ -1,0 +1,111 @@
+agent-1  | INFO:     Uvicorn running on http://0.0.0.0:39707 (Press CTRL+C to quit)
+agent-1  | INFO:     Started parent process [1]
+agent-1  | INFO:     Started server process [9]
+redis-1  | 1:C 26 Nov 2026 09:13:10.284 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+agent-1  | INFO:     Waiting for application startup.
+redis-1  | 1:C 26 Nov 2026 09:13:10.285 * oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+agent-1  | {"time": "2026-11-26T09:13:17.289753+00:00", "level": "INFO", "message": "Agent started", "event": "startup", "environment": "staging", "port": 39707}
+agent-1  | INFO:     Application startup complete.
+agent-1  | INFO:     Started server process [8]
+agent-1  | INFO:     Waiting for application startup.
+redis-1  | 1:C 26 Nov 2026 09:13:10.285 * Redis version=7.4.12, bits=64, commit=00000000, modified=0, pid=1, just started
+agent-1  | {"time": "2026-11-26T09:13:17.329295+00:00", "level": "INFO", "message": "Agent started", "event": "startup", "environment": "staging", "port": 39707}
+agent-1  | INFO:     Application startup complete.
+agent-1  | {"time": "2026-11-26T09:13:20.457365+00:00", "level": "INFO", "message": "Request completed", "event": "request", "method": "GET", "route": "/health", "status": 200, "duration_ms": 2.033}
+agent-1  | INFO:     127.0.0.1:32812 - "GET /health HTTP/1.1" 200 OK
+agent-1  | {"time": "2026-11-26T09:13:20.551077+00:00", "level": "INFO", "message": "Request completed", "event": "request", "method": "GET", "route": "/ready", "status": 200, "duration_ms": 17.109}
+agent-1  | INFO:     172.18.0.1:44672 - "GET /ready HTTP/1.1" 200 OK
+redis-1  | 1:C 26 Nov 2026 09:13:10.285 * Configuration loaded
+redis-1  | 1:M 26 Nov 2026 09:13:10.285 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+redis-1  | 1:M 26 Nov 2026 09:13:10.285 * monotonic clock: POSIX clock_gettime
+redis-1  | 1:M 26 Nov 2026 09:13:10.287 * Running mode=standalone, port=6379.
+redis-1  | 1:M 26 Nov 2026 09:13:10.287 * Server initialized
+redis-1  | 1:M 26 Nov 2026 09:13:10.296 * Creating AOF base file appendonly.aof.1.base.rdb on server start
+redis-1  | 1:M 26 Nov 2026 09:13:10.309 * Creating AOF incr file appendonly.aof.1.incr.aof on server start
+redis-1  | 1:M 26 Nov 2026 09:13:10.309 * Ready to accept connections tcp
+agent-1  | {"time": "2026-11-26T09:13:21.053875+00:00", "level": "INFO", "message": "Request completed", "event": "request", "method": "GET", "route": "/health", "status": 200, "duration_ms": 1.605}
+agent-1  | INFO:     172.18.0.1:44674 - "GET /health HTTP/1.1" 200 OK
+agent-1  | {"time": "2026-11-26T09:13:21.064105+00:00", "level": "INFO", "message": "Request completed", "event": "request", "method": "GET", "route": "/ready", "status": 200, "duration_ms": 1.236}
+agent-1  | INFO:     172.18.0.1:44688 - "GET /ready HTTP/1.1" 200 OK
+agent-1  | {"time": "2026-11-26T09:13:21.073625+00:00", "level": "INFO", "message": "Request completed", "event": "request", "method": "POST", "route": "/ask", "status": 401, "duration_ms": 1.347}
+agent-1  | INFO:     172.18.0.1:44696 - "POST /ask HTTP/1.1" 401 Unauthorized
+agent-1  | {"time": "2026-11-26T09:13:21.083900+00:00", "level": "INFO", "message": "Request completed", "event": "request", "method": "POST", "route": "/ask", "status": 401, "duration_ms": 1.363}
+agent-1  | INFO:     172.18.0.1:44702 - "POST /ask HTTP/1.1" 401 Unauthorized
+agent-1  | {"time": "2026-11-26T09:13:21.094621+00:00", "level": "INFO", "message": "Request completed", "event": "request", "method": "POST", "route": "/ask", "status": 422, "duration_ms": 2.457}
+agent-1  | INFO:     172.18.0.1:44710 - "POST /ask HTTP/1.1" 422 Unprocessable Entity
+agent-1  | {"time": "2026-11-26T09:13:21.104638+00:00", "level": "INFO", "message": "Request completed", "event": "request", "method": "POST", "route": "/ask", "status": 422, "duration_ms": 1.337}
+agent-1  | INFO:     172.18.0.1:44714 - "POST /ask HTTP/1.1" 422 Unprocessable Entity
+agent-1  | {"time": "2026-11-26T09:13:21.116066+00:00", "level": "INFO", "message": "Request completed", "event": "request", "method": "POST", "route": "/ask", "status": 422, "duration_ms": 3.25}
+agent-1  | INFO:     172.18.0.1:44716 - "POST /ask HTTP/1.1" 422 Unprocessable Entity
+agent-1  | {"time": "2026-11-26T09:13:21.125458+00:00", "level": "INFO", "message": "Request completed", "event": "request", "method": "POST", "route": "/ask", "status": 422, "duration_ms": 0.838}
+agent-1  | INFO:     172.18.0.1:44728 - "POST /ask HTTP/1.1" 422 Unprocessable Entity
+agent-1  | {"time": "2026-11-26T09:13:21.190035+00:00", "level": "INFO", "message": "Request completed", "event": "request", "method": "POST", "route": "/ask", "status": 429, "duration_ms": 27.416}
+agent-1  | INFO:     172.18.0.1:44866 - "POST /ask HTTP/1.1" 429 Too Many Requests
+agent-1  | {"time": "2026-11-26T09:13:21.190527+00:00", "level": "INFO", "message": "Request completed", "event": "request", "method": "POST", "route": "/ask", "status": 429, "duration_ms": 23.378}
+agent-1  | INFO:     172.18.0.1:44858 - "POST /ask HTTP/1.1" 429 Too Many Requests
+agent-1  | {"time": "2026-11-26T09:13:21.191107+00:00", "level": "INFO", "message": "Request completed", "event": "request", "method": "POST", "route": "/ask", "status": 429, "duration_ms": 22.505}
+agent-1  | INFO:     172.18.0.1:44868 - "POST /ask HTTP/1.1" 429 Too Many Requests
+agent-1  | {"time": "2026-11-26T09:13:21.194985+00:00", "level": "INFO", "message": "Request completed", "event": "request", "method": "POST", "route": "/ask", "status": 429, "duration_ms": 22.332}
+agent-1  | INFO:     172.18.0.1:44908 - "POST /ask HTTP/1.1" 429 Too Many Requests
+agent-1  | {"time": "2026-11-26T09:13:21.197028+00:00", "level": "INFO", "message": "Request completed", "event": "request", "method": "POST", "route": "/ask", "status": 429, "duration_ms": 29.766}
+agent-1  | INFO:     172.18.0.1:44876 - "POST /ask HTTP/1.1" 429 Too Many Requests
+agent-1  | {"time": "2026-11-26T09:13:21.197751+00:00", "level": "INFO", "message": "Request completed", "event": "request", "method": "POST", "route": "/ask", "status": 429, "duration_ms": 28.871}
+agent-1  | INFO:     172.18.0.1:44900 - "POST /ask HTTP/1.1" 429 Too Many Requests
+agent-1  | {"time": "2026-11-26T09:13:21.199850+00:00", "level": "INFO", "message": "Request completed", "event": "request", "method": "POST", "route": "/ask", "status": 429, "duration_ms": 31.139}
+agent-1  | INFO:     172.18.0.1:44884 - "POST /ask HTTP/1.1" 429 Too Many Requests
+agent-1  | {"time": "2026-11-26T09:13:21.200272+00:00", "level": "INFO", "message": "Request completed", "event": "request", "method": "POST", "route": "/ask", "status": 429, "duration_ms": 31.48}
+agent-1  | INFO:     172.18.0.1:44848 - "POST /ask HTTP/1.1" 429 Too Many Requests
+agent-1  | {"time": "2026-11-26T09:13:21.200747+00:00", "level": "INFO", "message": "Request completed", "event": "request", "method": "POST", "route": "/ask", "status": 429, "duration_ms": 30.389}
+agent-1  | INFO:     172.18.0.1:44904 - "POST /ask HTTP/1.1" 429 Too Many Requests
+agent-1  | {"time": "2026-11-26T09:13:21.201053+00:00", "level": "INFO", "message": "Request completed", "event": "request", "method": "POST", "route": "/ask", "status": 429, "duration_ms": 29.612}
+agent-1  | INFO:     172.18.0.1:44906 - "POST /ask HTTP/1.1" 429 Too Many Requests
+agent-1  | {"time": "2026-11-26T09:13:21.283218+00:00", "level": "INFO", "message": "Request completed", "event": "request", "method": "POST", "route": "/ask", "status": 200, "duration_ms": 139.622}
+agent-1  | INFO:     172.18.0.1:44784 - "POST /ask HTTP/1.1" 200 OK
+agent-1  | {"time": "2026-11-26T09:13:21.284985+00:00", "level": "INFO", "message": "Request completed", "event": "request", "method": "POST", "route": "/ask", "status": 200, "duration_ms": 144.469}
+agent-1  | INFO:     172.18.0.1:44750 - "POST /ask HTTP/1.1" 200 OK
+agent-1  | {"time": "2026-11-26T09:13:21.287034+00:00", "level": "INFO", "message": "Request completed", "event": "request", "method": "POST", "route": "/ask", "status": 200, "duration_ms": 144.999}
+agent-1  | INFO:     172.18.0.1:44766 - "POST /ask HTTP/1.1" 200 OK
+agent-1  | {"time": "2026-11-26T09:13:21.289593+00:00", "level": "INFO", "message": "Request completed", "event": "request", "method": "POST", "route": "/ask", "status": 200, "duration_ms": 136.236}
+agent-1  | INFO:     172.18.0.1:44828 - "POST /ask HTTP/1.1" 200 OK
+agent-1  | {"time": "2026-11-26T09:13:21.293589+00:00", "level": "INFO", "message": "Request completed", "event": "request", "method": "POST", "route": "/ask", "status": 200, "duration_ms": 146.782}
+agent-1  | INFO:     172.18.0.1:44816 - "POST /ask HTTP/1.1" 200 OK
+agent-1  | {"time": "2026-11-26T09:13:21.296964+00:00", "level": "INFO", "message": "Request completed", "event": "request", "method": "POST", "route": "/ask", "status": 200, "duration_ms": 155.56}
+agent-1  | INFO:     172.18.0.1:44738 - "POST /ask HTTP/1.1" 200 OK
+agent-1  | {"time": "2026-11-26T09:13:21.313320+00:00", "level": "INFO", "message": "Request completed", "event": "request", "method": "POST", "route": "/ask", "status": 200, "duration_ms": 141.225}
+agent-1  | INFO:     172.18.0.1:44844 - "POST /ask HTTP/1.1" 200 OK
+agent-1  | {"time": "2026-11-26T09:13:21.318181+00:00", "level": "INFO", "message": "Request completed", "event": "request", "method": "POST", "route": "/ask", "status": 200, "duration_ms": 170.357}
+agent-1  | INFO:     172.18.0.1:44804 - "POST /ask HTTP/1.1" 200 OK
+agent-1  | {"time": "2026-11-26T09:13:21.320778+00:00", "level": "INFO", "message": "Request completed", "event": "request", "method": "POST", "route": "/ask", "status": 200, "duration_ms": 178.687}
+agent-1  | {"time": "2026-11-26T09:13:21.320817+00:00", "level": "INFO", "message": "Request completed", "event": "request", "method": "POST", "route": "/ask", "status": 200, "duration_ms": 172.922}
+agent-1  | INFO:     172.18.0.1:44788 - "POST /ask HTTP/1.1" 200 OK
+agent-1  | INFO:     172.18.0.1:44780 - "POST /ask HTTP/1.1" 200 OK
+agent-1  | INFO:     Received SIGTERM, exiting.
+agent-1  | INFO:     Terminated child process [8]
+agent-1  | INFO:     Terminated child process [9]
+agent-1  | INFO:     Waiting for child process [8]
+agent-1  | INFO:     Shutting down
+agent-1  | INFO:     Shutting down
+agent-1  | INFO:     Waiting for application shutdown.
+agent-1  | {"time": "2026-11-26T09:13:23.998299+00:00", "level": "INFO", "message": "Agent stopped", "event": "shutdown"}
+agent-1  | INFO:     Application shutdown complete.
+agent-1  | INFO:     Finished server process [8]
+agent-1  | INFO:     Waiting for child process [9]
+agent-1  | INFO:     Waiting for application shutdown.
+agent-1  | INFO:     Application shutdown complete.
+agent-1  | INFO:     Finished server process [9]
+agent-1  | {"time": "2026-11-26T09:13:24.051994+00:00", "level": "INFO", "message": "Agent stopped", "event": "shutdown"}
+agent-1  | INFO:     Stopping parent process [1]
+agent-1  | INFO:     Uvicorn running on http://0.0.0.0:39707 (Press CTRL+C to quit)
+agent-1  | INFO:     Started parent process [1]
+agent-1  | INFO:     Started server process [8]
+agent-1  | INFO:     Waiting for application startup.
+agent-1  | INFO:     Application startup complete.
+agent-1  | {"time": "2026-11-26T09:13:26.736405+00:00", "level": "INFO", "message": "Agent started", "event": "startup", "environment": "staging", "port": 39707}
+agent-1  | INFO:     Started server process [9]
+agent-1  | INFO:     Waiting for application startup.
+agent-1  | INFO:     Application startup complete.
+agent-1  | {"time": "2026-11-26T09:13:26.754941+00:00", "level": "INFO", "message": "Agent started", "event": "startup", "environment": "staging", "port": 39707}
+agent-1  | {"time": "2026-11-26T09:13:26.948950+00:00", "level": "INFO", "message": "Request completed", "event": "request", "method": "GET", "route": "/ready", "status": 200, "duration_ms": 19.083}
+agent-1  | INFO:     172.18.0.1:44998 - "GET /ready HTTP/1.1" 200 OK
+agent-1  | {"time": "2026-11-26T09:13:26.953964+00:00", "level": "INFO", "message": "Request completed", "event": "request", "method": "POST", "route": "/ask", "status": 429, "duration_ms": 3.257}
+agent-1  | INFO:     172.18.0.1:45010 - "POST /ask HTTP/1.1" 429 Too Many Requests

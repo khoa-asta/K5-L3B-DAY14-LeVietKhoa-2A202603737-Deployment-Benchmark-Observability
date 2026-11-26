@@ -1,0 +1,25 @@
+[
+  {
+    "name": "eval_v2_fixed",
+    "command": [
+      "/tmp/lab14-cp7-venv/bin/python",
+      "eval/run_eval.py",
+      "--url",
+      "http://localhost:8002",
+      "--min-accuracy",
+      "1.0",
+      "--baseline",
+      "reports/eval_v2.json",
+      "--out",
+      "reports/eval_v2_fixed.json"
+    ],
+    "started_at": "2026-11-26T10:33:05.812214+00:00",
+    "finished_at": "2026-11-26T10:33:10.858207+00:00",
+    "wall_seconds": 5.046,
+    "exit_code": 0,
+    "config": {
+      "MOCK_SLOW_RATE": 0,
+      "MOCK_ERROR_RATE": 0
+    }
+  }
+]

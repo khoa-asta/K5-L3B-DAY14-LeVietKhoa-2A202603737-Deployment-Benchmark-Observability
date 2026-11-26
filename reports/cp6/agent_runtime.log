@@ -1,0 +1,19 @@
+Booting VM for replica 1
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     Started parent process [460]
+INFO:     Started server process [468]
+INFO:     Started server process [469]
+INFO:     Waiting for application startup.
+2026-11-26T09:56:30.011615108Z [INFO] Agent started time="2026-11-26T09:56:30.009616+00:00" event="startup" environment="production" port=8000
+2026-11-26T09:56:30.011620638Z [INFO] Agent started time="2026-11-26T09:56:30.009815+00:00" event="startup" environment="production" port=8000
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Application startup complete.
+2026-11-26T09:57:38.213306400Z [INFO] Request completed time="2026-11-26T09:57:38.210541+00:00" event="request" method="GET" route="/health" status=200 duration_ms=21.998
+INFO:     100.64.0.1:32492 - "GET /health HTTP/1.1" 200 OK
+2026-11-26T09:57:38.747289467Z [INFO] Request completed time="2026-11-26T09:57:38.747099+00:00" event="request" method="GET" route="/ready" status=200 duration_ms=128.369
+INFO:     100.64.0.2:60216 - "GET /ready HTTP/1.1" 200 OK
+2026-11-26T09:57:39.118055714Z [INFO] Request completed time="2026-11-26T09:57:39.117732+00:00" event="request" method="POST" route="/ask" status=401 duration_ms=7.071
+INFO:     100.64.0.3:31882 - "POST /ask HTTP/1.1" 401 Unauthorized
+2026-11-26T09:57:39.685350449Z [INFO] Request completed time="2026-11-26T09:57:39.684489+00:00" event="request" method="POST" route="/ask" status=200 duration_ms=179.314
+INFO:     100.64.0.4:20408 - "POST /ask HTTP/1.1" 200 OK

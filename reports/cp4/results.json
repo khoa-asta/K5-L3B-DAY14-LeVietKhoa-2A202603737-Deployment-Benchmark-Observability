@@ -1,0 +1,341 @@
+{
+  "develop": {
+    "run_at_utc": "2026-11-26T08:55:05.454535+00:00",
+    "base_url": "http://127.0.0.1:8000",
+    "checks": [
+      {
+        "file": "develop_health.http",
+        "status": 200,
+        "body": {
+          "status": "ok",
+          "uptime_seconds": -0.6,
+          "version": "1.0.0",
+          "environment": "development",
+          "timestamp": "2026-11-26T08:55:05.441035+00:00",
+          "checks": {
+            "memory": {
+              "status": "ok",
+              "used_percent": 41.5
+            }
+          }
+        }
+      },
+      {
+        "file": "develop_ready.http",
+        "status": 200,
+        "body": {
+          "ready": true,
+          "in_flight_requests": 1
+        }
+      },
+      {
+        "file": "develop_ask.http",
+        "status": 200,
+        "body": {
+          "answer": "Tôi là AI agent được deploy lên cloud. Câu hỏi của bạn đã được nhận."
+        }
+      }
+    ],
+    "shutdown": {
+      "signal": "SIGTERM",
+      "signal_sent_at_utc": "2026-11-26T08:55:08.545840+00:00",
+      "request_finished_at_utc": "2026-11-26T08:55:11.549664+00:00",
+      "request_status": 200,
+      "curl_exit_code": 0,
+      "process_exit_code": 0,
+      "stderr": "",
+      "delay_before_signal_seconds": 0.05
+    },
+    "owned_server_stopped": true
+  },
+  "production": {
+    "run_at_utc": "2026-11-26T09:02:37.116907+00:00",
+    "project": "k5-day14-scaling",
+    "base_url": "http://localhost:8080",
+    "checks": [
+      {
+        "file": "production_health.http",
+        "status": 200,
+        "body": {
+          "status": "ok",
+          "instance_id": "instance-65dc1c",
+          "uptime_seconds": 2.6,
+          "storage": "redis",
+          "redis_connected": true
+        }
+      },
+      {
+        "file": "production_ready.http",
+        "status": 200,
+        "body": {
+          "ready": true,
+          "instance": "instance-3b7542"
+        }
+      },
+      {
+        "file": "history_before_failover.http",
+        "status": 200,
+        "body": {
+          "session_id": "cc659c26-d031-458d-bbd6-bf29185f8b15",
+          "messages": [
+            {
+              "role": "user",
+              "content": "What is Docker?",
+              "timestamp": "2026-11-26T09:02:59.749163+00:00"
+            },
+            {
+              "role": "assistant",
+              "content": "Container là cách đóng gói app để chạy ở mọi nơi. Build once, run anywhere!",
+              "timestamp": "2026-11-26T09:02:59.859147+00:00"
+            },
+            {
+              "role": "user",
+              "content": "Why do we need containers?",
+              "timestamp": "2026-11-26T09:02:59.865366+00:00"
+            },
+            {
+              "role": "assistant",
+              "content": "Đây là câu trả lời từ AI agent (mock). Trong production, đây sẽ là response từ OpenAI/Anthropic.",
+              "timestamp": "2026-11-26T09:03:00.016911+00:00"
+            },
+            {
+              "role": "user",
+              "content": "What is Kubernetes?",
+              "timestamp": "2026-11-26T09:03:00.021153+00:00"
+            },
+            {
+              "role": "assistant",
+              "content": "Agent đang hoạt động tốt! (mock response) Hỏi thêm câu hỏi đi nhé.",
+              "timestamp": "2026-11-26T09:03:00.134366+00:00"
+            },
+            {
+              "role": "user",
+              "content": "How does load balancing work?",
+              "timestamp": "2026-11-26T09:03:00.138011+00:00"
+            },
+            {
+              "role": "assistant",
+              "content": "Agent đang hoạt động tốt! (mock response) Hỏi thêm câu hỏi đi nhé.",
+              "timestamp": "2026-11-26T09:03:00.286587+00:00"
+            },
+            {
+              "role": "user",
+              "content": "What is Redis used for?",
+              "timestamp": "2026-11-26T09:03:00.290568+00:00"
+            },
+            {
+              "role": "assistant",
+              "content": "Đây là câu trả lời từ AI agent (mock). Trong production, đây sẽ là response từ OpenAI/Anthropic.",
+              "timestamp": "2026-11-26T09:03:00.426517+00:00"
+            }
+          ],
+          "count": 10
+        }
+      },
+      {
+        "file": "chat_after_instance_stop.http",
+        "status": 200,
+        "body": {
+          "session_id": "cc659c26-d031-458d-bbd6-bf29185f8b15",
+          "question": "Does my session survive an instance shutdown?",
+          "answer": "Đây là câu trả lời từ AI agent (mock). Trong production, đây sẽ là response từ OpenAI/Anthropic.",
+          "turn": 7,
+          "served_by": "instance-65dc1c",
+          "storage": "redis"
+        }
+      },
+      {
+        "file": "history_after_failover.http",
+        "status": 200,
+        "body": {
+          "session_id": "cc659c26-d031-458d-bbd6-bf29185f8b15",
+          "messages": [
+            {
+              "role": "user",
+              "content": "What is Docker?",
+              "timestamp": "2026-11-26T09:02:59.749163+00:00"
+            },
+            {
+              "role": "assistant",
+              "content": "Container là cách đóng gói app để chạy ở mọi nơi. Build once, run anywhere!",
+              "timestamp": "2026-11-26T09:02:59.859147+00:00"
+            },
+            {
+              "role": "user",
+              "content": "Why do we need containers?",
+              "timestamp": "2026-11-26T09:02:59.865366+00:00"
+            },
+            {
+              "role": "assistant",
+              "content": "Đây là câu trả lời từ AI agent (mock). Trong production, đây sẽ là response từ OpenAI/Anthropic.",
+              "timestamp": "2026-11-26T09:03:00.016911+00:00"
+            },
+            {
+              "role": "user",
+              "content": "What is Kubernetes?",
+              "timestamp": "2026-11-26T09:03:00.021153+00:00"
+            },
+            {
+              "role": "assistant",
+              "content": "Agent đang hoạt động tốt! (mock response) Hỏi thêm câu hỏi đi nhé.",
+              "timestamp": "2026-11-26T09:03:00.134366+00:00"
+            },
+            {
+              "role": "user",
+              "content": "How does load balancing work?",
+              "timestamp": "2026-11-26T09:03:00.138011+00:00"
+            },
+            {
+              "role": "assistant",
+              "content": "Agent đang hoạt động tốt! (mock response) Hỏi thêm câu hỏi đi nhé.",
+              "timestamp": "2026-11-26T09:03:00.286587+00:00"
+            },
+            {
+              "role": "user",
+              "content": "What is Redis used for?",
+              "timestamp": "2026-11-26T09:03:00.290568+00:00"
+            },
+            {
+              "role": "assistant",
+              "content": "Đây là câu trả lời từ AI agent (mock). Trong production, đây sẽ là response từ OpenAI/Anthropic.",
+              "timestamp": "2026-11-26T09:03:00.426517+00:00"
+            },
+            {
+              "role": "user",
+              "content": "Does my session survive an instance shutdown?",
+              "timestamp": "2026-11-26T09:03:02.197386+00:00"
+            },
+            {
+              "role": "assistant",
+              "content": "Đây là câu trả lời từ AI agent (mock). Trong production, đây sẽ là response từ OpenAI/Anthropic.",
+              "timestamp": "2026-11-26T09:03:02.320933+00:00"
+            }
+          ],
+          "count": 12
+        }
+      },
+      {
+        "file": "redis_down_health.http",
+        "status": 200,
+        "body": {
+          "status": "degraded",
+          "instance_id": "instance-568d33",
+          "uptime_seconds": 8.6,
+          "storage": "redis",
+          "redis_connected": false
+        }
+      },
+      {
+        "file": "redis_down_ready.http",
+        "status": 503,
+        "body": {
+          "detail": "Redis not available"
+        }
+      },
+      {
+        "file": "redis_recovered_ready.http",
+        "status": 200,
+        "body": {
+          "ready": true,
+          "instance": "instance-568d33"
+        }
+      }
+    ],
+    "build_method": "Pinned CP2 base digest in a separate Dockerfile copy; docker build followed by compose up --no-build --pull never",
+    "services": [
+      {
+        "service": "agent",
+        "name": "k5-day14-scaling-agent-1",
+        "status": "running",
+        "health": "healthy"
+      },
+      {
+        "service": "agent",
+        "name": "k5-day14-scaling-agent-2",
+        "status": "running",
+        "health": "healthy"
+      },
+      {
+        "service": "agent",
+        "name": "k5-day14-scaling-agent-3",
+        "status": "running",
+        "health": "healthy"
+      },
+      {
+        "service": "nginx",
+        "name": "k5-day14-scaling-nginx-1",
+        "status": "running",
+        "health": null
+      },
+      {
+        "service": "redis",
+        "name": "k5-day14-scaling-redis-1",
+        "status": "running",
+        "health": "healthy"
+      }
+    ],
+    "instances": [
+      {
+        "container_id": "d5cd087d530cc58c3457c1289d2f19fbf23254c0efc13221be7703a22966fb28",
+        "status": "ok",
+        "instance_id": "instance-3d2370",
+        "uptime_seconds": 5.3,
+        "storage": "redis",
+        "redis_connected": true
+      },
+      {
+        "container_id": "bb104239b18d2dad5b4468d1f5dbf641cccea3b82b4a555a3b759298c49ddf44",
+        "status": "ok",
+        "instance_id": "instance-3b7542",
+        "uptime_seconds": 6.5,
+        "storage": "redis",
+        "redis_connected": true
+      },
+      {
+        "container_id": "0acb9fae261cea590565b4caf13e281df3a85ed4a87ea526f627157812e17ad8",
+        "status": "ok",
+        "instance_id": "instance-65dc1c",
+        "uptime_seconds": 7.0,
+        "storage": "redis",
+        "redis_connected": true
+      }
+    ],
+    "supplied_script": {
+      "exit_code": 0,
+      "session_id": "cc659c26-d031-458d-bbd6-bf29185f8b15",
+      "instances_per_request": [
+        "instance-3d2370",
+        "instance-65dc1c",
+        "instance-3b7542",
+        "instance-3d2370",
+        "instance-65dc1c"
+      ],
+      "unique_instances": [
+        "instance-3b7542",
+        "instance-3d2370",
+        "instance-65dc1c"
+      ]
+    },
+    "session_ttl_seconds": 3599,
+    "stopped_instance": "instance-3d2370",
+    "failover": {
+      "stopped_instance": "instance-3d2370",
+      "served_by": "instance-65dc1c",
+      "messages_before": 10,
+      "messages_after": 12,
+      "original_history_preserved": true
+    },
+    "restored_instance_before_redis_outage": {
+      "status": "ok",
+      "instance_id": "instance-568d33",
+      "uptime_seconds": 1.5,
+      "storage": "redis",
+      "redis_connected": true
+    },
+    "cleanup": {
+      "exit_code": 0,
+      "remaining_containers": [],
+      "remaining_networks": []
+    }
+  }
+}

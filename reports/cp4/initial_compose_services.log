@@ -1,0 +1,79 @@
+agent-3  | ✅ Connected to Redis
+redis-1  | 1:C 26 Nov 2026 08:59:15.209 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+agent-3  | INFO:     Started server process [1]
+agent-3  | INFO:     Waiting for application startup.
+agent-3  | INFO:app:Starting instance instance-7bad0e
+agent-3  | INFO:app:Storage: Redis ✅
+agent-3  | INFO:     Application startup complete.
+agent-3  | INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+agent-3  | INFO:     127.0.0.1:44180 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     172.18.0.6:42064 - "GET /ready HTTP/1.1" 200 OK
+agent-3  | INFO:     127.0.0.1:44218 - "GET /health HTTP/1.1" 200 OK
+agent-3  | INFO:     172.18.0.6:42064 - "POST /chat HTTP/1.1" 200 OK
+agent-3  | INFO:     172.18.0.6:42064 - "GET /chat/b4179934-60b6-4f01-8a02-a4ebf8d3b23f/history HTTP/1.1" 200 OK
+agent-3  | INFO:     172.18.0.6:42064 - "GET /chat/b4179934-60b6-4f01-8a02-a4ebf8d3b23f/history HTTP/1.1" 200 OK
+redis-1  | 1:C 26 Nov 2026 08:59:15.210 * oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+redis-1  | 1:C 26 Nov 2026 08:59:15.210 * Redis version=7.4.12, bits=64, commit=00000000, modified=0, pid=1, just started
+redis-1  | 1:C 26 Nov 2026 08:59:15.210 * Configuration loaded
+redis-1  | 1:M 26 Nov 2026 08:59:15.211 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+redis-1  | 1:M 26 Nov 2026 08:59:15.211 * monotonic clock: POSIX clock_gettime
+agent-2  | ✅ Connected to Redis
+agent-2  | INFO:     Started server process [1]
+agent-2  | INFO:     Waiting for application startup.
+agent-2  | INFO:app:Starting instance instance-a8f496
+agent-2  | INFO:app:Storage: Redis ✅
+agent-2  | INFO:     Application startup complete.
+agent-2  | INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+agent-2  | INFO:     127.0.0.1:44164 - "GET /health HTTP/1.1" 200 OK
+redis-1  | 1:M 26 Nov 2026 08:59:15.214 * Running mode=standalone, port=6379.
+redis-1  | 1:M 26 Nov 2026 08:59:15.214 * Server initialized
+agent-2  | INFO:     172.18.0.6:57844 - "GET /health HTTP/1.1" 200 OK
+redis-1  | 1:M 26 Nov 2026 08:59:15.215 * Ready to accept connections tcp
+agent-2  | INFO:     127.0.0.1:44212 - "GET /health HTTP/1.1" 200 OK
+agent-2  | INFO:     172.18.0.6:57844 - "POST /chat HTTP/1.1" 200 OK
+agent-2  | INFO:     172.18.0.6:57844 - "POST /chat HTTP/1.1" 200 OK
+agent-2  | INFO:     172.18.0.6:57844 - "GET /chat/b4179934-60b6-4f01-8a02-a4ebf8d3b23f/history HTTP/1.1" 200 OK
+agent-2  | INFO:     Shutting down
+agent-2  | INFO:     Waiting for application shutdown.
+agent-2  | INFO:app:Instance instance-a8f496 shutting down
+agent-2  | INFO:     Application shutdown complete.
+agent-2  | INFO:     Finished server process [1]
+redis-1  | 1:signal-handler (1795683579) Received SIGTERM scheduling shutdown...
+redis-1  | 1:M 26 Nov 2026 08:59:39.271 * User requested shutdown...
+redis-1  | 1:M 26 Nov 2026 08:59:39.271 * Saving the final RDB snapshot before exiting.
+redis-1  | 1:M 26 Nov 2026 08:59:39.286 * DB saved on disk
+redis-1  | 1:M 26 Nov 2026 08:59:39.286 # Redis is now ready to exit, bye bye...
+nginx-1  | /docker-entrypoint.sh: /docker-entrypoint.d/ is not empty, will attempt to perform configuration
+nginx-1  | /docker-entrypoint.sh: Looking for shell scripts in /docker-entrypoint.d/
+nginx-1  | /docker-entrypoint.sh: Launching /docker-entrypoint.d/10-listen-on-ipv6-by-default.sh
+nginx-1  | 10-listen-on-ipv6-by-default.sh: info: Getting the checksum of /etc/nginx/conf.d/default.conf
+nginx-1  | 10-listen-on-ipv6-by-default.sh: info: Enabled listen on IPv6 in /etc/nginx/conf.d/default.conf
+nginx-1  | /docker-entrypoint.sh: Sourcing /docker-entrypoint.d/15-local-resolvers.envsh
+nginx-1  | /docker-entrypoint.sh: Launching /docker-entrypoint.d/20-envsubst-on-templates.sh
+nginx-1  | /docker-entrypoint.sh: Launching /docker-entrypoint.d/30-tune-worker-processes.sh
+agent-1  | ✅ Connected to Redis
+nginx-1  | /docker-entrypoint.sh: Configuration complete; ready for start up
+nginx-1  | 172.18.0.1 - - [26/Nov/2026:08:59:31 +0000] "GET /ready HTTP/1.1" 200 43 "-" "curl/8.5.0"
+nginx-1  | 172.18.0.1 - - [26/Nov/2026:08:59:36 +0000] "POST /chat HTTP/1.1" 200 241 "-" "Python-urllib/3.12"
+nginx-1  | 172.18.0.1 - - [26/Nov/2026:08:59:36 +0000] "POST /chat HTTP/1.1" 200 252 "-" "Python-urllib/3.12"
+nginx-1  | 172.18.0.1 - - [26/Nov/2026:08:59:36 +0000] "POST /chat HTTP/1.1" 200 245 "-" "Python-urllib/3.12"
+nginx-1  | 172.18.0.1 - - [26/Nov/2026:08:59:36 +0000] "POST /chat HTTP/1.1" 200 278 "-" "Python-urllib/3.12"
+nginx-1  | 172.18.0.1 - - [26/Nov/2026:08:59:36 +0000] "POST /chat HTTP/1.1" 200 272 "-" "Python-urllib/3.12"
+nginx-1  | 172.18.0.1 - - [26/Nov/2026:08:59:36 +0000] "GET /chat/b4179934-60b6-4f01-8a02-a4ebf8d3b23f/history HTTP/1.1" 200 1470 "-" "Python-urllib/3.12"
+nginx-1  | 172.18.0.1 - - [26/Nov/2026:08:59:36 +0000] "GET /chat/b4179934-60b6-4f01-8a02-a4ebf8d3b23f/history HTTP/1.1" 200 1470 "-" "curl/8.5.0"
+nginx-1  | 172.18.0.1 - - [26/Nov/2026:08:59:38 +0000] "POST /chat HTTP/1.1" 200 271 "-" "curl/8.5.0"
+nginx-1  | 172.18.0.1 - - [26/Nov/2026:08:59:38 +0000] "GET /chat/b4179934-60b6-4f01-8a02-a4ebf8d3b23f/history HTTP/1.1" 200 1762 "-" "curl/8.5.0"
+nginx-1  | 2026/11/26 09:00:37 [error] 30#30: *16 upstream timed out (110: Operation timed out) while connecting to upstream, client: 172.18.0.1, server: , request: "GET /health HTTP/1.1", upstream: "http://172.18.0.3:8000/health", host: "localhost:8080"
+agent-1  | INFO:     Started server process [1]
+agent-1  | INFO:     Waiting for application startup.
+agent-1  | INFO:app:Starting instance instance-9ac2a3
+agent-1  | INFO:app:Storage: Redis ✅
+agent-1  | INFO:     Application startup complete.
+agent-1  | INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+agent-1  | INFO:     127.0.0.1:44188 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     172.18.0.6:34336 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:44198 - "GET /health HTTP/1.1" 200 OK
+agent-1  | INFO:     172.18.0.6:34336 - "POST /chat HTTP/1.1" 200 OK
+agent-1  | INFO:     172.18.0.6:34336 - "POST /chat HTTP/1.1" 200 OK
+agent-1  | INFO:     172.18.0.6:34336 - "POST /chat HTTP/1.1" 200 OK
+time="2026-11-26T09:00:39Z" level=warning msg="/mnt/c/Khoa/VinUni/Lab14/K5-L3B-DAY14-LeVietKhoa-2A202603737-Deployment-Benchmark-Observability/05-scaling-reliability/production/docker-compose.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"

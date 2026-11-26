@@ -1,0 +1,1 @@
+Excluded: compose run locust started dependencies and restored deploy.replicas=2. Interrupted; corrected all measured run commands with --no-deps and waited for the intended healthy target count before each valid run.

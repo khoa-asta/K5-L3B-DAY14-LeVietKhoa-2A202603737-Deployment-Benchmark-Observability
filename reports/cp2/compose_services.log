@@ -1,0 +1,60 @@
+nginx-1  | /docker-entrypoint.sh: /docker-entrypoint.d/ is not empty, will attempt to perform configuration
+nginx-1  | /docker-entrypoint.sh: Looking for shell scripts in /docker-entrypoint.d/
+nginx-1  | /docker-entrypoint.sh: Launching /docker-entrypoint.d/10-listen-on-ipv6-by-default.sh
+nginx-1  | 10-listen-on-ipv6-by-default.sh: info: Getting the checksum of /etc/nginx/conf.d/default.conf
+nginx-1  | 10-listen-on-ipv6-by-default.sh: info: Enabled listen on IPv6 in /etc/nginx/conf.d/default.conf
+nginx-1  | /docker-entrypoint.sh: Sourcing /docker-entrypoint.d/15-local-resolvers.envsh
+nginx-1  | /docker-entrypoint.sh: Launching /docker-entrypoint.d/20-envsubst-on-templates.sh
+nginx-1  | /docker-entrypoint.sh: Launching /docker-entrypoint.d/30-tune-worker-processes.sh
+nginx-1  | /docker-entrypoint.sh: Configuration complete; ready for start up
+nginx-1  | 172.18.0.1 - - [26/Nov/2026:08:13:42 +0000] "GET / HTTP/1.1" 200 60 "-" "curl/8.5.0"
+nginx-1  | 172.18.0.1 - - [26/Nov/2026:08:13:42 +0000] "POST /ask HTTP/1.1" 200 95 "-" "curl/8.5.0"
+nginx-1  | 172.18.0.1 - - [26/Nov/2026:08:13:42 +0000] "GET /ready HTTP/1.1" 200 14 "-" "curl/8.5.0"
+redis-1  | 1:C 26 Nov 2026 08:13:25.511 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+redis-1  | 1:C 26 Nov 2026 08:13:25.511 * oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+agent-1  | INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+agent-1  | INFO:     Started parent process [1]
+agent-1  | INFO:     Started server process [8]
+agent-1  | INFO:     Waiting for application startup.
+agent-1  | INFO:     Started server process [9]
+agent-1  | {"time":"2026-11-26 08:13:38,294","level":"INFO","msg":"Starting agent..."}
+agent-1  | INFO:     Waiting for application startup.
+agent-1  | {"time":"2026-11-26 08:13:38,294","level":"INFO","msg":"Starting agent..."}
+agent-1  | {"time":"2026-11-26 08:13:38,395","level":"INFO","msg":"Agent ready"}
+agent-1  | INFO:     Application startup complete.
+agent-1  | {"time":"2026-11-26 08:13:38,397","level":"INFO","msg":"Agent ready"}
+agent-1  | INFO:     Application startup complete.
+agent-1  | INFO:     127.0.0.1:45912 - "GET /health HTTP/1.1" 200 OK
+redis-1  | 1:C 26 Nov 2026 08:13:25.511 * Redis version=7.4.12, bits=64, commit=00000000, modified=0, pid=1, just started
+redis-1  | 1:C 26 Nov 2026 08:13:25.511 * Configuration loaded
+redis-1  | 1:M 26 Nov 2026 08:13:25.512 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+redis-1  | 1:M 26 Nov 2026 08:13:25.512 * monotonic clock: POSIX clock_gettime
+qdrant-1  |            _                 _    
+qdrant-1  |   __ _  __| |_ __ __ _ _ __ | |_  
+qdrant-1  |  / _` |/ _` | '__/ _` | '_ \| __| 
+qdrant-1  | | (_| | (_| | | | (_| | | | | |_  
+redis-1   | 1:M 26 Nov 2026 08:13:25.515 * Running mode=standalone, port=6379.
+redis-1   | 1:M 26 Nov 2026 08:13:25.515 * Server initialized
+redis-1   | 1:M 26 Nov 2026 08:13:25.515 * Ready to accept connections tcp
+agent-1  | INFO:     172.18.0.5:58996 - "GET /health HTTP/1.1" 200 OK
+qdrant-1  |  \__, |\__,_|_|  \__,_|_| |_|\__| 
+qdrant-1  |     |_|                           
+qdrant-1  | 
+qdrant-1  | Version: 1.9.0, build: b99d5074
+qdrant-1  | Access web UI at http://localhost:6333/dashboard
+qdrant-1  | 
+qdrant-1  | 2026-11-26T08:13:25.655333Z  INFO storage::content_manager::consensus::persistent: Initializing new raft state at ./storage/raft_state.json    
+qdrant-1  | 2026-11-26T08:13:25.676327Z  INFO qdrant: Distributed mode disabled    
+qdrant-1  | 2026-11-26T08:13:25.676383Z  INFO qdrant: Telemetry reporting enabled, id: 4c4032e2-f907-4e54-9bd3-221816483058    
+qdrant-1  | 2026-11-26T08:13:25.678127Z  INFO qdrant::actix: TLS disabled for REST API    
+qdrant-1  | 2026-11-26T08:13:25.678236Z  INFO qdrant::actix: Qdrant HTTP listening on 6333    
+qdrant-1  | 2026-11-26T08:13:25.678269Z  INFO actix_server::builder: Starting 7 workers
+agent-1   | INFO:     172.18.0.5:58996 - "GET /health HTTP/1.1" 200 OK
+agent-1   | INFO:     172.18.0.5:58996 - "GET / HTTP/1.1" 200 OK
+agent-1   | {"time":"2026-11-26 08:13:42,313","level":"INFO","msg":"{"event": "request", "q_len": 21}"}
+agent-1   | INFO:     172.18.0.5:58996 - "POST /ask HTTP/1.1" 200 OK
+agent-1   | INFO:     172.18.0.5:58996 - "GET /ready HTTP/1.1" 200 OK
+qdrant-1  | 2026-11-26T08:13:25.678302Z  INFO actix_server::server: Actix runtime found; starting in Actix runtime
+qdrant-1  | 2026-11-26T08:13:25.687803Z  INFO qdrant::tonic: Qdrant gRPC listening on 6334    
+qdrant-1  | 2026-11-26T08:13:25.687853Z  INFO qdrant::tonic: TLS disabled for gRPC API    
+time="2026-11-26T08:13:44Z" level=warning msg="/mnt/c/Khoa/VinUni/Lab14/K5-L3B-DAY14-LeVietKhoa-2A202603737-Deployment-Benchmark-Observability/02-docker/production/docker-compose.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"

@@ -1,0 +1,7 @@
+{
+  "scope": "Local HTTP fixture only; not public deployment evidence",
+  "four_case_contract": true,
+  "wrong_key_detected": true,
+  "redirect_not_followed": true,
+  "unencrypted_public_url_rejected": true
+}

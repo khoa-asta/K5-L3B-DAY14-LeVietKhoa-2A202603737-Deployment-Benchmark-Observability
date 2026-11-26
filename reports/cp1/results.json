@@ -1,0 +1,76 @@
+{
+  "run_at_utc": "2026-11-26T07:59:05.962764+00:00",
+  "python": "3.12.3",
+  "base_url": "http://localhost:8000",
+  "checks": [
+    {
+      "file": "develop_root.http",
+      "method": "GET",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "file": "develop_ask_query.http",
+      "method": "POST",
+      "path": "/ask?question=Hello",
+      "status": 200
+    },
+    {
+      "file": "develop_ask_json.http",
+      "method": "POST",
+      "path": "/ask",
+      "status": 422
+    },
+    {
+      "file": "develop_health.http",
+      "method": "GET",
+      "path": "/health",
+      "status": 404
+    },
+    {
+      "file": "production_root.http",
+      "method": "GET",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "file": "production_ask_json.http",
+      "method": "POST",
+      "path": "/ask",
+      "status": 200
+    },
+    {
+      "file": "production_ask_empty.http",
+      "method": "POST",
+      "path": "/ask",
+      "status": 422
+    },
+    {
+      "file": "production_health.http",
+      "method": "GET",
+      "path": "/health",
+      "status": 200
+    },
+    {
+      "file": "production_ready.http",
+      "method": "GET",
+      "path": "/ready",
+      "status": 200
+    }
+  ],
+  "production_shutdown": {
+    "request_status": 200,
+    "request_exit_code": 0,
+    "process_exit_code": 0,
+    "stderr": ""
+  },
+  "production_logging": {
+    "json_object_line_count": 0,
+    "invalid_json_candidate_line_count": 0,
+    "non_json_app_warnings": [
+      "WARNING:root:OPENAI_API_KEY not set — using mock LLM"
+    ],
+    "app_info_events_visible": false,
+    "observation": "config.py logs a warning before app.py calls basicConfig; the default handler and WARNING level remain active, so app INFO events are suppressed and the warning is not JSON."
+  }
+}

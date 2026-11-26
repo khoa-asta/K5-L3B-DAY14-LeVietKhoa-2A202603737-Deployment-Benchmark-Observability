@@ -1,0 +1,40 @@
+name: Agent quality gate
+on:
+  push:
+  pull_request:
+jobs:
+  eval:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: 06-lab-complete/benchmark-observability/develop
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - name: Start v2 and wait for readiness
+        env:
+          AGENT_VERSION: v2
+          PORT: '8002'
+          MOCK_ERROR_RATE: '0'
+          MOCK_SLOW_RATE: '0'
+        run: |
+          python app.py > /tmp/agent.log 2>&1 &
+          echo $! > /tmp/agent.pid
+          for attempt in $(seq 1 30); do
+            if curl --fail --silent http://localhost:8002/ready; then exit 0; fi
+            sleep 1
+          done
+          cat /tmp/agent.log
+          exit 1
+      - name: Require at least 85 percent accuracy and no regression
+        run: >-
+          python eval/run_eval.py --url http://localhost:8002
+          --min-accuracy 0.85 --baseline reports/eval_v2.json
+          --out /tmp/eval_ci.json
+      - name: Stop local agent
+        if: always()
+        run: |
+          if test -f /tmp/agent.pid; then kill "$(cat /tmp/agent.pid)" || true; fi

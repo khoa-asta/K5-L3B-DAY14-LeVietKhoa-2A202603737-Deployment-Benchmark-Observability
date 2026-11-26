@@ -1,0 +1,17 @@
+INFO:     172.17.0.1:43478 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:43482 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:43486 - "POST /ask HTTP/1.1" 200 OK
+INFO:     172.17.0.1:43492 - "GET /ready HTTP/1.1" 200 OK
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     Started parent process [1]
+INFO:     Started server process [8]
+INFO:     Waiting for application startup.
+INFO:     Started server process [9]
+{"time":"2026-11-26 08:12:26,033","level":"INFO","msg":"Starting agent..."}
+INFO:     Waiting for application startup.
+{"time":"2026-11-26 08:12:26,033","level":"INFO","msg":"Starting agent..."}
+{"time":"2026-11-26 08:12:26,134","level":"INFO","msg":"Agent ready"}
+INFO:     Application startup complete.
+{"time":"2026-11-26 08:12:26,135","level":"INFO","msg":"Agent ready"}
+INFO:     Application startup complete.
+{"time":"2026-11-26 08:12:26,252","level":"INFO","msg":"{"event": "request", "q_len": 15}"}

@@ -1,0 +1,35 @@
+{
+  "checked_at": "2026-11-26T10:39:51.770645+00:00",
+  "container_names": [
+    "k5-day14-observability-agent-4"
+  ],
+  "agent_targets": [
+    {
+      "discoveredLabels": {
+        "__address__": "172.18.0.4:8000",
+        "__always_scrape_classic_histograms__": "false",
+        "__convert_classic_histograms_to_nhcb__": "false",
+        "__meta_dns_name": "agent",
+        "__metrics_path__": "/metrics",
+        "__scheme__": "http",
+        "__scrape_interval__": "5s",
+        "__scrape_native_histograms__": "false",
+        "__scrape_timeout__": "5s",
+        "job": "agent"
+      },
+      "labels": {
+        "instance": "172.18.0.4:8000",
+        "job": "agent"
+      },
+      "scrapePool": "agent",
+      "scrapeUrl": "http://172.18.0.4:8000/metrics",
+      "globalUrl": "http://172.18.0.4:8000/metrics",
+      "lastError": "",
+      "lastScrape": "2026-11-26T10:39:49.748463396Z",
+      "lastScrapeDuration": 0.008125123,
+      "health": "up",
+      "scrapeInterval": "5s",
+      "scrapeTimeout": "5s"
+    }
+  ]
+}

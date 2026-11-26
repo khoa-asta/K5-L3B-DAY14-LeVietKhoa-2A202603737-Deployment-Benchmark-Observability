@@ -1,0 +1,89 @@
+{
+  "checked_at": "2026-11-26T10:44:06.685463+00:00",
+  "checks": [
+    {
+      "method": "GET",
+      "path": "/health",
+      "has_key": false,
+      "status": 200,
+      "headers": {
+        "Server": "nginx/1.28.3",
+        "Date": "Thu, 26 Nov 2026 10:44:05 GMT",
+        "Content-Type": "application/json",
+        "Content-Length": "80",
+        "Connection": "close",
+        "x-request-id": "981168759c85",
+        "X-Served-By": "172.18.0.8:8000"
+      },
+      "body": "{\"status\":\"ok\",\"version\":\"1.0.0\",\"agent_version\":\"v2\",\"instance\":\"5660f560d3b8\"}"
+    },
+    {
+      "method": "GET",
+      "path": "/ready",
+      "has_key": false,
+      "status": 200,
+      "headers": {
+        "Server": "nginx/1.28.3",
+        "Date": "Thu, 26 Nov 2026 10:44:05 GMT",
+        "Content-Type": "application/json",
+        "Content-Length": "14",
+        "Connection": "close",
+        "x-request-id": "3fc85bb86af0",
+        "X-Served-By": "172.18.0.4:8000"
+      },
+      "body": "{\"ready\":true}"
+    },
+    {
+      "method": "GET",
+      "path": "/metrics",
+      "has_key": false,
+      "status": 404,
+      "headers": {
+        "Server": "nginx/1.28.3",
+        "Date": "Thu, 26 Nov 2026 10:44:05 GMT",
+        "Content-Type": "text/html",
+        "Content-Length": "153",
+        "Connection": "close"
+      },
+      "body": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.28.3</center>\r\n</body>\r\n</html>\r\n"
+    },
+    {
+      "method": "POST",
+      "path": "/ask",
+      "has_key": false,
+      "status": 401,
+      "headers": {
+        "Server": "nginx/1.28.3",
+        "Date": "Thu, 26 Nov 2026 10:44:05 GMT",
+        "Content-Type": "application/json",
+        "Content-Length": "41",
+        "Connection": "close",
+        "x-request-id": "656aa20605b6",
+        "x-trace-id": "43e74a4e47c181adc087949e4c58aab3",
+        "X-Served-By": "172.18.0.8:8000"
+      },
+      "body": "{\"detail\":\"Invalid or missing X-API-Key\"}"
+    },
+    {
+      "method": "POST",
+      "path": "/ask",
+      "has_key": true,
+      "status": 200,
+      "headers": {
+        "Server": "nginx/1.28.3",
+        "Date": "Thu, 26 Nov 2026 10:44:05 GMT",
+        "Content-Type": "application/json",
+        "Content-Length": "415",
+        "Connection": "close",
+        "x-request-id": "505064853f6a",
+        "x-trace-id": "ee762aa63fce67d2b377192803a621af",
+        "X-Served-By": "172.18.0.8:8000"
+      },
+      "body": "{\"answer\":\"Container đóng gói code cùng dependencies và runtime thành image chạy giống nhau ở mọi môi trường. Docker build image từ Dockerfile, chạy được ở laptop lẫn cloud.\",\"model\":\"mock-llm-small\",\"agent_version\":\"v2\",\"usage\":{\"input_tokens\":72,\"output_tokens\":40,\"cost_usd\":3.48e-05},\"llm_latency_ms\":188.2,\"request_id\":\"505064853f6a\",\"trace_id\":\"ee762aa63fce67d2b377192803a621af\"}"
+    }
+  ],
+  "container_uids": [
+    "999",
+    "999"
+  ]
+}

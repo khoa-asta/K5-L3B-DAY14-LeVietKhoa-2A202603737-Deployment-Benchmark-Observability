@@ -1,0 +1,42 @@
+[
+  {
+    "Containers": 0,
+    "Created": 1795680712,
+    "Id": "sha256:d275b97979ad38aa3a4d2b1c28ae0b7785ddf9148441e0406c5248a883c38ee4",
+    "Labels": {},
+    "ParentId": "",
+    "Descriptor": {
+      "mediaType": "application/vnd.oci.image.index.v1+json",
+      "digest": "sha256:d275b97979ad38aa3a4d2b1c28ae0b7785ddf9148441e0406c5248a883c38ee4",
+      "size": 856
+    },
+    "RepoDigests": [
+      "my-agent@sha256:d275b97979ad38aa3a4d2b1c28ae0b7785ddf9148441e0406c5248a883c38ee4"
+    ],
+    "RepoTags": [
+      "my-agent:advanced"
+    ],
+    "SharedSize": -1,
+    "Size": 239817498
+  },
+  {
+    "Containers": 0,
+    "Created": 1795680634,
+    "Id": "sha256:13ea94e27f978d133076b820811f2635317f48c4f9f2b8cceff47253d537f754",
+    "Labels": {},
+    "ParentId": "",
+    "Descriptor": {
+      "mediaType": "application/vnd.oci.image.index.v1+json",
+      "digest": "sha256:13ea94e27f978d133076b820811f2635317f48c4f9f2b8cceff47253d537f754",
+      "size": 856
+    },
+    "RepoDigests": [
+      "my-agent@sha256:13ea94e27f978d133076b820811f2635317f48c4f9f2b8cceff47253d537f754"
+    ],
+    "RepoTags": [
+      "my-agent:develop"
+    ],
+    "SharedSize": -1,
+    "Size": 1667794165
+  }
+]

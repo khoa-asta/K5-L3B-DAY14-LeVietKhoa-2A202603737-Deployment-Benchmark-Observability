@@ -1,0 +1,13 @@
+{
+  "run_at_utc": "2026-11-26T08:59:13.245795+00:00",
+  "failed_phase": "GET /health after stopping one agent and then Redis",
+  "curl_exit_code": 28,
+  "curl_timeout_seconds": 60,
+  "observed_nginx_log": "upstream timed out while connecting to upstream",
+  "interpretation": "Nginx was still trying a stopped agent address; restore the agent before testing Redis outage separately.",
+  "cleanup": {
+    "exit_code": 0,
+    "remaining_containers": [],
+    "remaining_networks": []
+  }
+}

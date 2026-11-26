@@ -1,0 +1,18 @@
+{
+  "args": [
+    "docker",
+    "compose",
+    "-p",
+    "k5-day14-observability",
+    "up",
+    "-d",
+    "--build",
+    "--scale",
+    "agent=1"
+  ],
+  "started_at": "2026-11-26T10:37:27.479327+00:00",
+  "finished_at": "2026-11-26T10:37:32.399872+00:00",
+  "elapsed_s": 4.921,
+  "exit_code": 0,
+  "env": {}
+}

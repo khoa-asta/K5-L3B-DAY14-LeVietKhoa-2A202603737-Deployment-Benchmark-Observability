@@ -1,0 +1,9 @@
+HTTP/1.1 200 OK
+Server: nginx/1.31.10
+Date: Thu, 26 Nov 2026 09:03:02 GMT
+Content-Type: application/json
+Content-Length: 294
+Connection: keep-alive
+X-Served-By: 172.18.0.5:8000
+
+{"session_id":"cc659c26-d031-458d-bbd6-bf29185f8b15","question":"Does my session survive an instance shutdown?","answer":"Đây là câu trả lời từ AI agent (mock). Trong production, đây sẽ là response từ OpenAI/Anthropic.","turn":7,"served_by":"instance-65dc1c","storage":"redis"}

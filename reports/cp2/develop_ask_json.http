@@ -1,0 +1,7 @@
+HTTP/1.1 422 Unprocessable Entity
+date: Thu, 26 Nov 2026 08:12:21 GMT
+server: uvicorn
+content-length: 94
+content-type: application/json
+
+{"detail":[{"type":"missing","loc":["query","question"],"msg":"Field required","input":null}]}

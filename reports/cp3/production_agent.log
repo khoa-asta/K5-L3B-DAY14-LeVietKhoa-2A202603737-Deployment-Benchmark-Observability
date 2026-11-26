@@ -1,0 +1,47 @@
+INFO:     Started server process [29630]
+INFO:     Waiting for application startup.
+INFO:app:Security layer initialized
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:43198 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43204 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43216 - "POST /ask HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:43228 - "POST /ask HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:43234 - "POST /auth/token HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:43246 - "POST /auth/token HTTP/1.1" 200 OK
+INFO:cost_guard:Usage: user=student req=1 cost=$0.0000/1.0
+INFO:     127.0.0.1:43250 - "POST /ask HTTP/1.1" 200 OK
+INFO:cost_guard:Usage: user=student req=2 cost=$0.0000/1.0
+INFO:     127.0.0.1:43252 - "POST /ask HTTP/1.1" 200 OK
+INFO:cost_guard:Usage: user=student req=3 cost=$0.0001/1.0
+INFO:     127.0.0.1:43260 - "POST /ask HTTP/1.1" 200 OK
+INFO:cost_guard:Usage: user=student req=4 cost=$0.0001/1.0
+INFO:     127.0.0.1:43268 - "POST /ask HTTP/1.1" 200 OK
+INFO:cost_guard:Usage: user=student req=5 cost=$0.0001/1.0
+INFO:     127.0.0.1:43276 - "POST /ask HTTP/1.1" 200 OK
+INFO:cost_guard:Usage: user=student req=6 cost=$0.0001/1.0
+INFO:     127.0.0.1:43282 - "POST /ask HTTP/1.1" 200 OK
+INFO:cost_guard:Usage: user=student req=7 cost=$0.0001/1.0
+INFO:     127.0.0.1:43298 - "POST /ask HTTP/1.1" 200 OK
+INFO:cost_guard:Usage: user=student req=8 cost=$0.0002/1.0
+INFO:     127.0.0.1:43312 - "POST /ask HTTP/1.1" 200 OK
+INFO:cost_guard:Usage: user=student req=9 cost=$0.0002/1.0
+INFO:     127.0.0.1:43326 - "POST /ask HTTP/1.1" 200 OK
+INFO:cost_guard:Usage: user=student req=10 cost=$0.0002/1.0
+INFO:     127.0.0.1:43342 - "POST /ask HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43350 - "POST /ask HTTP/1.1" 429 Too Many Requests
+INFO:     127.0.0.1:43358 - "POST /ask HTTP/1.1" 429 Too Many Requests
+INFO:     127.0.0.1:43364 - "POST /ask HTTP/1.1" 429 Too Many Requests
+INFO:     127.0.0.1:43380 - "POST /ask HTTP/1.1" 429 Too Many Requests
+INFO:     127.0.0.1:43382 - "POST /ask HTTP/1.1" 429 Too Many Requests
+INFO:     127.0.0.1:43392 - "POST /ask HTTP/1.1" 429 Too Many Requests
+INFO:     127.0.0.1:43400 - "POST /ask HTTP/1.1" 429 Too Many Requests
+INFO:     127.0.0.1:43412 - "POST /ask HTTP/1.1" 429 Too Many Requests
+INFO:     127.0.0.1:43420 - "POST /ask HTTP/1.1" 429 Too Many Requests
+INFO:     127.0.0.1:43426 - "POST /ask HTTP/1.1" 429 Too Many Requests
+INFO:     127.0.0.1:43430 - "GET /me/usage HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:app:Shutdown
+INFO:     Application shutdown complete.
+INFO:     Finished server process [29630]

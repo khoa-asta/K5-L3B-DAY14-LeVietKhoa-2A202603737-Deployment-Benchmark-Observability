@@ -1,0 +1,27 @@
+{
+  "project_id": "2f3faad2-01ba-47ce-996b-cbb3ffa77642",
+  "environment_id": "a4e6b267-af2e-4361-874e-6766cc78c7b9",
+  "project_name": "day14-production-agent",
+  "dashboard_url": "https://railway.com/project/2f3faad2-01ba-47ce-996b-cbb3ffa77642",
+  "redis": {
+    "serviceId": "ab738d16-0c21-4e7b-ac72-f8722d6d546e",
+    "name": "Redis"
+  },
+  "agent": {
+    "id": "3dd202bc-5168-430c-a22c-988471def247",
+    "name": "agent"
+  },
+  "configured_variable_names": [
+    "REDIS_URL",
+    "ENVIRONMENT",
+    "PORT",
+    "RATE_LIMIT_PER_MINUTE",
+    "DAILY_BUDGET_USD",
+    "REDIS_TIMEOUT_SECONDS",
+    "AGENT_API_KEY"
+  ],
+  "redis_reference": "${{Redis.REDIS_URL}}",
+  "successful_deployment_id": "8683509d-30a9-4ef4-9a02-b292118ab2ed",
+  "public_url": "https://agent-production-49b4e6b2.up.railway.app",
+  "deployment_status": "SUCCESS"
+}

@@ -1,0 +1,3 @@
+NAME                     IMAGE                  COMMAND                  SERVICE   CREATED          STATUS                    PORTS
+k5-day14-final-agent-1   k5-day14-final-agent   "sh -c 'exec uvicorn…"   agent     12 seconds ago   Up 5 seconds (healthy)    8000/tcp, 0.0.0.0:39707->39707/tcp, [::]:39707->39707/tcp
+k5-day14-final-redis-1   redis:7-alpine         "docker-entrypoint.s…"   redis     13 seconds ago   Up 10 seconds (healthy)   6379/tcp

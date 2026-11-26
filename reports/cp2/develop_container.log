@@ -1,0 +1,8 @@
+INFO:     172.17.0.1:43390 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:43402 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:43404 - "POST /ask?question=What%20is%20Docker%3F HTTP/1.1" 200 OK
+INFO:     172.17.0.1:43408 - "POST /ask HTTP/1.1" 422 Unprocessable Entity
+INFO:     Started server process [1]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)

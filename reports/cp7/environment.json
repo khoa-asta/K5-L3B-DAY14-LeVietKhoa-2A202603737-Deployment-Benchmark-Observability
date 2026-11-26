@@ -1,0 +1,25 @@
+{
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "python": "3.12.3",
+  "cpu": "Intel Core i7-6820HQ @ 2.70GHz",
+  "logical_cpus": 8,
+  "memory_bytes": 8270802944,
+  "docker_engine": "29.1.3",
+  "compose": "2.40.3",
+  "agent_defaults": {
+    "MOCK_LATENCY_MS": 120,
+    "MOCK_JITTER_MS": 60,
+    "MOCK_RETRIEVAL_MS": 20,
+    "MOCK_SLOW_MS": 1500,
+    "LLM_MODEL": "mock-llm-small"
+  },
+  "eval_fault_rates": {
+    "MOCK_ERROR_RATE": 0,
+    "MOCK_SLOW_RATE": 0
+  },
+  "performance_fault_rates": {
+    "MOCK_ERROR_RATE": 0.01,
+    "MOCK_SLOW_RATE": 0.03
+  },
+  "load_measurements": "before KB fixes; random mock, no fixed seed; latency percentiles include successful responses only; RPS includes all responses"
+}

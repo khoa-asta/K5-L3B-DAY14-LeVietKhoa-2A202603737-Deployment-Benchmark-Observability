@@ -1,0 +1,4 @@
+IMAGE               ID             DISK USAGE   CONTENT SIZE   EXTRA
+my-agent:advanced   d275b97979ad        240MB         57.4MB        
+my-agent:develop    13ea94e27f97       1.67GB          426MB        
+WARNING: This output is designed for human readability. For machine-readable output, please use --format.

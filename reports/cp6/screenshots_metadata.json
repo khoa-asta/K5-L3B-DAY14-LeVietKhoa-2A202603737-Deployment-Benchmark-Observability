@@ -1,0 +1,35 @@
+{
+  "captured_at_utc": "2026-11-26T10:00:36.148128+00:00",
+  "browser": "159.0.8154.6",
+  "running": {
+    "file": "screenshots/running.png",
+    "source_url": "https://agent-production-49b4e6b2.up.railway.app/health",
+    "response_status": 200,
+    "body": {
+      "status": "ok",
+      "environment": "production",
+      "version": "1.0.0"
+    }
+  },
+  "test": {
+    "file": "screenshots/test.png",
+    "source_file": "reports/cp6/public_check_report.html",
+    "data_file": "reports/cp6/public_checks.json",
+    "kind": "Browser screenshot of a rendered report from real HTTP checks"
+  },
+  "dashboard": {
+    "file": "screenshots/dashboard.png",
+    "source": "User-provided PNG from Downloads, visually inspected before copying",
+    "source_file_name": "dashboard.png",
+    "view": "Railway project overview, environment production",
+    "observed_services": {
+      "agent": "Online",
+      "Redis": "Online"
+    },
+    "saved_at_utc": "2026-11-26T15:20:25.428363+00:00",
+    "sha256": "06eea751c324c8f6627d3fc1841285f2ca8c414c8baae1e5a23defbd9c94ba73",
+    "width": 1921,
+    "height": 952,
+    "status": "Saved into repository; byte-for-byte identical to the user file"
+  }
+}

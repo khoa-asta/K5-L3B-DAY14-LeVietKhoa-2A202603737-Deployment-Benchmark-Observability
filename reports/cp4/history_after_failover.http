@@ -1,0 +1,9 @@
+HTTP/1.1 200 OK
+Server: nginx/1.31.10
+Date: Thu, 26 Nov 2026 09:03:02 GMT
+Content-Type: application/json
+Content-Length: 1769
+Connection: keep-alive
+X-Served-By: 172.18.0.3:8000
+
+{"session_id":"cc659c26-d031-458d-bbd6-bf29185f8b15","messages":[{"role":"user","content":"What is Docker?","timestamp":"2026-11-26T09:02:59.749163+00:00"},{"role":"assistant","content":"Container là cách đóng gói app để chạy ở mọi nơi. Build once, run anywhere!","timestamp":"2026-11-26T09:02:59.859147+00:00"},{"role":"user","content":"Why do we need containers?","timestamp":"2026-11-26T09:02:59.865366+00:00"},{"role":"assistant","content":"Đây là câu trả lời từ AI agent (mock). Trong production, đây sẽ là response từ OpenAI/Anthropic.","timestamp":"2026-11-26T09:03:00.016911+00:00"},{"role":"user","content":"What is Kubernetes?","timestamp":"2026-11-26T09:03:00.021153+00:00"},{"role":"assistant","content":"Agent đang hoạt động tốt! (mock response) Hỏi thêm câu hỏi đi nhé.","timestamp":"2026-11-26T09:03:00.134366+00:00"},{"role":"user","content":"How does load balancing work?","timestamp":"2026-11-26T09:03:00.138011+00:00"},{"role":"assistant","content":"Agent đang hoạt động tốt! (mock response) Hỏi thêm câu hỏi đi nhé.","timestamp":"2026-11-26T09:03:00.286587+00:00"},{"role":"user","content":"What is Redis used for?","timestamp":"2026-11-26T09:03:00.290568+00:00"},{"role":"assistant","content":"Đây là câu trả lời từ AI agent (mock). Trong production, đây sẽ là response từ OpenAI/Anthropic.","timestamp":"2026-11-26T09:03:00.426517+00:00"},{"role":"user","content":"Does my session survive an instance shutdown?","timestamp":"2026-11-26T09:03:02.197386+00:00"},{"role":"assistant","content":"Đây là câu trả lời từ AI agent (mock). Trong production, đây sẽ là response từ OpenAI/Anthropic.","timestamp":"2026-11-26T09:03:02.320933+00:00"}],"count":12}

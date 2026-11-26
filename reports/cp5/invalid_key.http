@@ -1,0 +1,7 @@
+HTTP/1.1 401 Unauthorized
+date: Thu, 26 Nov 2026 09:13:20 GMT
+server: uvicorn
+content-length: 39
+content-type: application/json
+
+{"detail":"Missing or invalid API key"}
